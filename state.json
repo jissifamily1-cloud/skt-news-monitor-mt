@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.munhwa.com/article/11634834",
-  "https://www.edaily.co.kr/News/Read?newsId=01371046645650640&mediaCodeNo=257",
-  "https://www.ddaily.co.kr/page/view/2026112909431496267",
-  "https://www.straightnews.co.kr/news/articleView.html?idxno=316484",
-  "http://www.newslock.co.kr/news/articleView.html?idxno=141251",
-  "https://www.viva100.com/article/20261127500486",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575883569478",
-  "http://topclass.chosun.com/news/articleView.html?idxno=37111",
-  "https://www.ddaily.co.kr/page/view/2026112909023807146",
   "https://www.ddaily.co.kr/page/view/2026112909265499753",
   "https://news-s.kr/view.html?id=L2611291006552b02",
   "http://www.stoo.com/article.php?aid=110140663268",
@@ -3000,9 +2991,18 @@
   "https://www.m-i.kr/news/articleView.html?idxno=2024735",
   "http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261129&SEQUENCE=0111",
   "https://www.kyeonggi.com/article/20261129580385",
-  "https://www.khan.co.kr/article/202611292025005"
+  "https://www.khan.co.kr/article/202611292025005",
+  "https://www.ddaily.co.kr/page/view/2026112718434347414",
+  "https://www.khan.co.kr/article/202611292030005",
+  "https://www.newstnt.com/news/articleView.html?idxno=731178",
+  "https://www.thelec.kr/news/articleView.html?idxno=66039",
+  "https://www.hani.co.kr/arti/politics/politics_general/1289658.html",
+  "https://www.elle.co.kr/article/1913604",
+  "https://www.newspim.com/news/view/20261129000164",
+  "http://www.journalist.or.kr/news/article.html?no=62193",
+  "https://www.khan.co.kr/article/202611292031005"
  ],
- "last_run": "2026-11-29T20:31:02.966174+09:00",
+ "last_run": "2026-11-29T20:35:47.570088+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3287,15 +3287,6 @@
   ]
  ],
  "seen_titles": [
-  "대구서구,AI시대청년진로모색강연개최",
-  "삼성전자로봇손에폴더블기술심었다…에스피지·에스비비테크주목",
-  "산인초,AI시대우리아이의글쓰기교육을함께고민하다",
-  "삼성전자,CES2027서인간형로봇첫선…제조현장혁신승부수",
-  "금속탐지기동원,경북대논술고사부정행위방지강화…적발은?",
-  "ETF이탈공포…美고용지표가관건[이정훈의코인위클리뷰]",
-  "채무감면·소송제외판단에AI…캠코,208억국민행복기금차세대발주",
-  "농협은행,2027년'초지능·초금융·초격차'선언",
-  "SK\"AI기업100개모아100조규모생태계구축\"",
   "카카오뱅크,애플페이로접점넓히고AI는내재화…플랫폼고도화속도",
   "부산시,건축물관리제도이행우수기관2년연속수상…AI·드론노후건...",
   "[키워드로읽는경제]미리읽는2027년/대격변시대,인간고유의안...",
@@ -6286,7 +6277,16 @@
   "\"민원보러왔다발길돌려\"...서대문구의회이용준의원,홍은1동주민...",
   "R)\"AI커닝막아라\"임용시험도내신도감독강화",
   "李대통령20년된등산화밑창‘뚝’…골프질문엔“난백돌이”",
-  "삼성전자첫휴머노이드,CES서본다"
+  "삼성전자첫휴머노이드,CES서본다",
+  "[DD주간브리핑]통신3사5GSA상용화·AWS'리인벤트'개막…AI기업...",
+  "차트삼킨‘AI음악’…속답답한플랫폼들",
+  "비명지르면CCTV자동추적...임실군,AI더해더똑똑한CCTV설치",
+  "SK,K-AI얼라이언스회원사100곳으로확대추진",
+  "이대통령,초광역특구법안‘52시간예외’논란에예송논쟁빗대“실...",
+  "폴스타의미래와함께한스페인말라가투어",
+  "전남광주서자율주행차30일첫운행…내년초까지200대투입",
+  "EBS새사장후보선출실패…12월중재투표",
+  "GS,동해1.2GW‘AI데이터센터’착공"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
