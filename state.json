@@ -1,16 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.ngonews.kr/news/articleView.html?idxno=243979",
-  "https://www.koit.co.kr/news/articleView.html?idxno=210059",
-  "https://www.seoul.co.kr/news/economy/industry/2026/11/24/20261124031002?wlog_tag3=naver",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261123.99099007105",
-  "https://www.apnews.kr/news/articleView.html?idxno=3053446",
-  "https://www.joongang.co.kr/article/25481238",
-  "https://www.mk.co.kr/article/12216607",
-  "https://www.segye.com/newsView/20261123515078?OutUrl=naver",
-  "https://www.khan.co.kr/article/202611232019005",
-  "https://www.obsnews.co.kr/news/articleView.html?idxno=1544696",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=668596",
   "https://www.thepublic.kr/news/articleView.html?idxno=328060",
   "http://www.breaknews.com/1253163",
@@ -3000,9 +2990,19 @@
   "https://www.inews365.com/news/article.html?no=945602",
   "https://www.munhwa.com/article/11634864",
   "https://www.joongang.co.kr/article/25482867",
-  "https://www.etoday.co.kr/news/view/2654057"
+  "https://www.etoday.co.kr/news/view/2654057",
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=282434",
+  "https://www.segye.com/newsView/20261129504606?OutUrl=naver",
+  "https://www.m-i.kr/news/articleView.html?idxno=2024663",
+  "https://www.kgnews.co.kr/news/article.html?no=921604",
+  "https://www.fnnews.com/news/202611291332332916",
+  "https://www.khan.co.kr/article/202611291341001",
+  "https://biz.newdaily.co.kr/site/data/html/2026/11/29/2026112950081.html",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868669&plink=ORI&cooper=NAVER",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261129134232Bv7",
+  "https://www.news1.kr/industry/general-industry/6369492"
  ],
- "last_run": "2026-11-29T13:40:49.043929+09:00",
+ "last_run": "2026-11-29T13:45:45.449105+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3239,16 +3239,6 @@
   ]
  ],
  "seen_titles": [
-  "[위클리오늘]KT소식(11.24)",
-  "KT\"생성형AI혜택과단말보험할인혜택함께받으세요\"",
-  "행안부-KT,AI로지역문제해결한다",
-  "KT·행안부,AI로지역상권살리고돌봄개선‘맞손’",
-  "AI기술로지역문제해결",
-  "KT,K-water와'물관리피지컬AI'추진…글로벌사업화까지나선다",
-  "[Biz&Now]KT·행안부“사회연대경제생태계”맞손",
-  "춘천상권살리고,청도돌봄지키고…KT,지역문제해결에AI투입",
-  "행안부·KT,지역사회AX추진‘맞손’",
-  "KT“골목상권살리기·돌봄서비스개선도AI로”",
   "[비즈투데이]KT·행정안전부,디지털격차해소업무협약",
   "KT·행안부,지역AI전환협약",
   "KT,행안부와지역사회AX확산…춘천·청도시범사업",
@@ -6238,7 +6228,17 @@
   "보은군,2년간30억원투입…스마트경로당160곳구축완료",
   "인천대초지도앞바다서어선,예인선이끄는부선과충돌해침몰…50대...",
   "젠슨황,1일부터美의회청문회…복귀조력트럼프불똥맞나",
-  "연말수요노린다…완구업계,대형합체로봇·팝업앞세워"
+  "연말수요노린다…완구업계,대형합체로봇·팝업앞세워",
+  "인천미취업청년82명…청년도약기지4기수료",
+  "노소영“숨겨진재산있나”…최태원9440억전액지급화해권고거부",
+  "SK,K-AI기업연합체100개사로확대…'100조원생태계'목표",
+  "인천대,기업연계실무형국제협상교육운영",
+  "토익도AI부정행위차단…안경에보안스티커부착·전파탐지기도입",
+  "“스마트안경벗어달라고요구해도되나요?”···기밀유출우려부터...",
+  "반도체초호황이만든576조…가계몫은고작7%,그마저도'IT성과급...",
+  "경찰,'리트만점'고이진우휴대전화확보…공범여부수사",
+  "세라젬,'굿디자인코리아'서산업부장관상",
+  "지구883바퀴돌았다…현대차그룹美주행시험장누적3540만㎞"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
