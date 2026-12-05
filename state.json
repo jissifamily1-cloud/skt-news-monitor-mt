@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.bloter.net/news/articleView.html?idxno=679972",
-  "https://www.newsis.com/view/NISX20261201_0003889919",
-  "https://www.newsis.com/view/NISX20261201_0003889957",
-  "https://www.mt.co.kr/tech/2026/12/01/2026113017192482059",
-  "https://www.dailian.co.kr/news/view/1720770/?sc=Naver",
-  "http://www.inews24.com/view/2032362",
-  "https://www.chosun.com/economy/tech_it/2026/12/01/CBL6UY4Z7JGCRN7SPYLEAAC62Q/",
-  "https://www.dailybrief.co.kr/news/articleView.html?idxno=7466",
-  "https://www.ekn.kr/web/view.php?key=20261201020197031",
   "http://www.nongaek.com/news/articleView.html?idxno=97682",
   "https://biz.chosun.com/it-science/ict/2026/12/01/5VFLPZ5DVJCZ7B52E5BKXHF6RE/",
   "https://www.dailian.co.kr/news/view/1721666/?sc=Naver",
@@ -3000,15 +2991,20 @@
   "https://www.etnews.com/20261205000056",
   "https://www.ekn.kr/web/view.php?key=20261205021439177",
   "https://www.news2day.co.kr/article/20261205500010",
-  "https://www.ddaily.co.kr/page/view/2026120512224678042"
+  "https://www.ddaily.co.kr/page/view/2026120512224678042",
+  "https://zdnet.co.kr/view/?no=20261205122654",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065583582346649",
+  "https://www.gokorea.kr/news/articleView.html?idxno=888223",
+  "https://www.ytn.co.kr/_ln/0104_202612051226191571",
+  "https://www.dt.co.kr/article/12098982",
+  "https://www.khan.co.kr/article/202612051225001",
+  "https://news.jtbc.co.kr/article/NB12331498?influxDiv=NAVER",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/05/2026120550035.html",
+  "https://www.newsis.com/view/NISX20261205_0003897005"
  ],
- "last_run": "2026-12-05T12:25:40.484780+09:00",
+ "last_run": "2026-12-05T12:31:04.599955+09:00",
  "initialized": true,
  "recent_sigs": [
-  [
-   "2026-12-05T06:30:35.184361+09:00",
-   "투자 공장에 추가 TSMC 애리조나 1000억달러"
-  ],
   [
    "2026-12-05T06:35:19.098420+09:00",
    "황과 확대 조사 움직임 의회 젠슨"
@@ -3212,18 +3208,13 @@
   [
    "2026-12-05T12:05:19.918841+09:00",
    "마켓플레이스에 본격화 생태계 구현 서비스까지 국민 에이전트"
+  ],
+  [
+   "2026-12-05T12:30:38.951424+09:00",
+   "공포 깨져 6000만원선마저 비트코인 한때 확산"
   ]
  ],
  "seen_titles": [
-  "휴대전화개통시안면인증꺼려지면간편인증·1원계좌인증받아도OK",
-  "대포폰부정개통걸리면곧바로영업정지…이통사'원스트라이크아웃...",
-  "통신3사,가입자에게최적요금제알려준다…12월부터순차고지",
-  "\"싼요금제로바꾸세요\"고지의무,'대포폰예방'2중인증…5대통신정...",
-  "KT새통신브랜드'냅냅'⋯기존요금제와뭐가다를까?[일문일답]",
-  "통신3사,2030겨냥무약정요금제경쟁...KT“데이터적게쓰면포인트...",
-  "[줌인]KT,해킹1년만에스카이라이프도뚫려...자회사보안관리'도마...",
-  "[현장]‘더하기’통신경쟁서나홀로‘빼기’전략…KT,단일요금제...",
-  "[논평]5G서비스7년간'반쪽'이었으니,이제획기적요금인하를",
   "“데이터덜쓰면포인트많이돌려줘”…KT,신규통신브랜드‘냅냅...",
   "데이터덜쓰면포인트로돌려준다…KT‘냅냅’,SKT‘에어’와맞대...",
   "[경제인사이드]'디지털통신비'10만원훌쩍…OTT·AI구독료잡기'총...",
@@ -6214,7 +6205,16 @@
   "부천시,GTX3개노선'국가철도망안반영'…역세권개발구상추진",
   "“코스피5%폭락했는데”…美증시‘24시간거래’의공습[머니+]",
   "[경제인사이드]60만원케이크와특급호텔의명품마케팅전략",
-  "비트코인6000만원선위태…기관마진콜확산에연쇄청산우려"
+  "비트코인6000만원선위태…기관마진콜확산에연쇄청산우려",
+  "AI보이스피싱탐지기준생긴다",
+  "강원랜드,AI로감사체계바꿨다…공기업최초독립형감사시스템구축",
+  "엔비디아·오픈AI겹악재에뉴욕증시하락…나스닥2.4%급락",
+  "'모르쇠'일관,AI황제이미지추락...'무한조사'대기중",
+  "트럼프“美에공장안지으면300%관세”",
+  "트럼프“미국에공장안지으면최대300%관세”…한국도콕집어거론",
+  "뉴욕증시일제히하락…엔비디아·오픈AI에무슨일이",
+  "\"삼성전자,이르면다음주美냉각업체모덱서스인수\"…성사시역대...",
+  "비트코인,한때6000만원선마저깨져…양자컴퓨터發공포확산"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
