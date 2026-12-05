@@ -1,14 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.inthenews.co.kr/news/article.html?no=95516",
-  "https://www.cwn.kr/news/articleView.html?idxno=63450",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3772955",
-  "https://www.lawtimes.co.kr/news/articleView.html?idxno=230613",
-  "https://www.danbinews.com/news/articleView.html?idxno=34296",
-  "https://www.newspim.com/news/view/20261205000009",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3773004",
-  "https://www.chosun.com/national/court_law/2026/12/05/IQJX3FFLERFXPHA25XIVHGKD2M/",
   "https://www.tokenpost.kr/news/cryptocurrency/449354",
   "http://www.kjdaily.com/article.php?aid=1796397718694493276",
   "https://www.greened.kr/news/articleView.html?idxno=356539",
@@ -3000,9 +2992,17 @@
   "https://www.dailysecu.com/news/articleView.html?idxno=209991",
   "https://www.m-economynews.com/news/article.html?no=72487",
   "https://www.wikitree.co.kr/articles/1180656",
-  "http://www.newskr.kr/news/articleView.html?idxno=108585"
+  "http://www.newskr.kr/news/articleView.html?idxno=108585",
+  "https://www.jemin.com/news/articleView.html?idxno=850169",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890779",
+  "https://www.jemin.com/news/articleView.html?idxno=850161",
+  "https://www.jemin.com/news/articleView.html?idxno=850166",
+  "https://www.artinsight.co.kr/news/view.php?no=83612",
+  "https://www.imaeil.com/page/view/2026120517535339748",
+  "https://www.yna.co.kr/view/AKR20261205046500001?input=1195m",
+  "https://www.etnews.com/20261205000110"
  ],
- "last_run": "2026-12-05T18:20:51.128298+09:00",
+ "last_run": "2026-12-05T18:25:43.664406+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3080,17 +3080,13 @@
   [
    "2026-12-05T18:10:24.549686+09:00",
    "138번 모른다 젠슨 모르쇠 기억 난다 청문회선 황도"
+  ],
+  [
+   "2026-12-05T18:25:19.373993+09:00",
+   "청문회 변동 1조 대비 고점 서학개미 사들인 넘게"
   ]
  ],
  "seen_titles": [
-  "호남권반도체클러스터,'정부선제투자'로미래경쟁력높인다",
-  "용인시,일자리창출우수기업8곳에인증서·현판수여",
-  "6·3지방선거당선자138명선거법위반기소",
-  "'이주'는챙겼지만'정착'은몰랐다",
-  "[오동룡의밀리터리인사이드]한미연합사'해체수순'…美지휘축,일...",
-  "과기정통부2027년예산29조7290억원확정…AI·첨단기술투자",
-  "검찰폐지후첫선거사건수사…기소율9%p넘게줄었다",
-  "비트코인·금하락에담긴경고…추가금리인상이AI주식위협할까",
   "美S&P500기업자사주매입8천254억달러…1~9월역대최대",
   "충남시장·군수6명'선거법위반'기소…민선9기출범5개월만에법...",
   "[사설]역대최대104조철도망,계획으로끝나선안돼",
@@ -6082,7 +6078,15 @@
   "과기정통부,내년민간정보보호예산5,265억원…AI해킹대응에1,750억...",
   "2036년,10년뒤를위해어떤준비를해야하는가?",
   "‘두번째시그널’일본보도자료엔조진웅이있었다…유넥스트,이재한...",
-  "코스피5%·코스닥6%폭락…반도체·로봇주'검은금요일'"
+  "코스피5%·코스닥6%폭락…반도체·로봇주'검은금요일'",
+  "샌디스크,골드만삭스목표주가180달러로하향에도반등…낸드공급난...",
+  "SK스퀘어,AI·반도체로무게추이동…11번가향방은?",
+  "팔란티어기술수장,2,020만달러주식매각…경영진지분변동주목",
+  "정부24,AI국민비서로민원서류15종발급추진…주요서비스첫화면에",
+  "[Opinion]수치심은어떻게고백으로이어지는가[도서/문학]",
+  "[속보]젠슨황\"내가먼저불륜녀에접근…성관계3년간4번\"",
+  "한동훈,張과같은날TK찾아\"대충하면與못이긴다…합쳐야\"",
+  "고점대비'30%뚝'엔비디아1조넘게사들인서학개미…청문회후변동..."
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
