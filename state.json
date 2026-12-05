@@ -1,17 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?partner=naver",
-  "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html?partner=naver",
-  "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html?partner=naver",
-  "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html?partner=naver",
-  "https://www.nytimes.com/2026/12/03/magazine/ai-chatbots-human-language.html?partner=naver",
-  "https://www.newspim.com/news/view/20261205000002",
-  "https://www.newspim.com/news/view/20261204000338",
-  "https://www.hankyung.com/article/202612049187i",
-  "https://www.chosun.com/economy/money/2026/12/04/Q5SGXVI6XNAK3IZTRQQM2VNTPE/",
-  "https://www.newspim.com/news/view/20261204000239",
-  "https://www.etoday.co.kr/news/view/2656849",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=669369",
   "https://www.chosun.com/economy/money/2026/12/04/ASEFQVVIWFBP7DR4I6ZPMZ35FI/",
   "https://www.etoday.co.kr/news/view/2656798",
@@ -3000,9 +2989,20 @@
   "https://www.hani.co.kr/arti/economy/finance/1290663.html",
   "https://www.seoul.co.kr/news/international/2026/12/05/20261205500022?wlog_tag3=naver",
   "https://www.dailian.co.kr/news/view/1723586/?sc=Naver",
-  "https://www.ddaily.co.kr/page/view/2026120310320406002"
+  "https://www.ddaily.co.kr/page/view/2026120310320406002",
+  "https://www.sedaily.com/article/20123139",
+  "https://www.sedaily.com/article/20123140",
+  "https://www.sedaily.com/article/20123138",
+  "https://www.ekn.kr/web/view.php?key=20261205020219227",
+  "https://www.gokorea.kr/news/articleView.html?idxno=888234",
+  "https://zdnet.co.kr/view/?no=20261205155111",
+  "https://www.jibs.co.kr/news/articles/articlesDetail/68298?feed=na",
+  "https://www.kukinews.com/article/view/kuk202612040197",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3773292",
+  "https://www.sedaily.com/article/20123136",
+  "https://www.sedaily.com/article/20123137"
  ],
- "last_run": "2026-12-05T16:05:41.939561+09:00",
+ "last_run": "2026-12-05T16:11:01.368539+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3076,20 +3076,13 @@
   [
    "2026-12-05T15:35:21.431904+09:00",
    "짤막영상 아파트 로봇이 빨래하고 모습 닫는다 창문 오면"
+  ],
+  [
+   "2026-12-05T16:10:34.979633+09:00",
+   "트럼프 시인 밀약 손절 경고 AI칩 밀반입 젠슨"
   ]
  ],
  "seen_titles": [
-  "ToKnowWhyJensenHuangShouldn’tRunNvidia,JustListentoHim",
-  "HowtheNvidiaSpyScandalRevealedtheA.I.ArmsRaceofOurTime",
-  "HowJensenHuangOperatesasSiliconValley’sMostPowerfulDealmaker",
-  "ShouldWeBeTalkingAboutA.I.LikeIt’saPerson?",
-  "[미국특징주]주식절반덜어낸코투,기술주폭락장서'나홀로생존'",
-  "[특징주]비트코인14%급락에관련주도약세…양자컴퓨터공포확산",
-  "삼전닉스만으론부족…증권가가꼽은내년'돈버는주식'[빈난새의빈...",
-  "AI암호체계무력화위협에국내보안株줄줄이폭등",
-  "[특징주]美양자내성암호전환촉구에양자컴관련주급등",
-  "AIㆍ양자컴퓨터에흔들린비트코인…장중14%넘게급락",
-  "코스피,5600선출발…美반도체주랠리",
   "장중3%올랐다가‘오픈AI쇼크’에5%급락마감한‘롤러코스피’",
   "앤스로픽,급등해최고가경신⋯나스닥100편입발표기대[마켓핫]",
   "딥시크,이젠최첨단AI'오픈소스'공개안한다",
@@ -6078,7 +6071,18 @@
   "비트코인,6천만원선뚫렸다…AI·양자컴공포에가상자산시장‘패닉...",
   "트럼프압박에도…“SK하닉,60조원美투자계획전격철회”무슨이유...",
   "젠슨황‘모른다·기억안나’…美하원서260회",
-  "[취재수첩]김용범이남긴증시숙제,또다른김용범이풀까"
+  "[취재수첩]김용범이남긴증시숙제,또다른김용범이풀까",
+  "AI·양자컴발암호체계‘비상’…美빅테크PQC전환속도전",
+  "트럼프“금리올리면경제죽어”…블랙아웃기간에워시통화폭로",
+  "AI·양자컴보안위협에‘비트코인’흔들…美금리인상까지겹악재",
+  "제7대항공보안협회장에박재완연임…‘AI시대항공보안플랫폼’본...",
+  "\"내가먼저접근\"…젠슨황,앨리스황과의관계전말털어놨다",
+  "고려대개인정보보호대학원교우회,제1회정기총회개최",
+  "제주운행차량감소전환..전기차는5만대넘어",
+  "서브컬처?이제‘대중문화’…역대최대106개사참가한AGF2026‘인산...",
+  "김건희여사'매관매직'상고기각으로징역5년확정…총형량9년",
+  "젠슨황,AI칩밀반입·中밀약시인…트럼프‘손절’경고",
+  "오픈AI‘매출정체·적자눈덩이’…AI거품론재점화"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
