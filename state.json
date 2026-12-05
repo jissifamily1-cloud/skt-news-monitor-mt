@@ -1,16 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733868",
-  "https://www.e-science.co.kr/news/articleView.html?idxno=141451",
-  "https://www.edaily.co.kr/News/Read?newsId=03519446645674912&mediaCodeNo=257",
-  "http://www.the-biz.co.kr/news/articleView.html?idxno=732736",
-  "https://www.ntoday.co.kr/news/articleView.html?idxno=131344",
-  "http://www.beyondpost.co.kr/view.php?ud=202612031504095981be44c0aacd_30",
-  "https://www.techm.kr/news/articleView.html?idxno=158035",
-  "http://www.efnews.co.kr/news/articleView.html?idxno=134517",
-  "https://www.mydaily.co.kr/page/view/2026120315041001982",
-  "https://www.pointe.co.kr/news/articleView.html?idxno=88843",
   "http://www.newstomato.com/ReadNews.aspx?no=1322878&inflow=N",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031423363400867",
   "https://www.m-i.kr/news/articleView.html?idxno=2026869",
@@ -3000,9 +2990,19 @@
   "https://www.ytn.co.kr/_ln/0104_202612051312006735",
   "http://www.srtimes.kr/news/articleView.html?idxno=219540",
   "https://www.pressian.com/pages/articles/2026120512204663740",
-  "http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56097"
+  "http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56097",
+  "https://www.hankyung.com/article/2026120512407",
+  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723019",
+  "https://www.viva100.com/article/20261205500156",
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=371336",
+  "https://www.viva100.com/article/20261205500166",
+  "https://www.mediatoday.co.kr/news/articleView.html?idxno=338945",
+  "http://www.inews24.com/view/2034148",
+  "https://www.sedaily.com/article/20123122",
+  "https://www.chosun.com/international/international_general/2026/12/05/HG3HC7ZJGJDPPOMFN6HP2DSJLQ/",
+  "https://www.hidomin.com/news/articleView.html?idxno=732377"
  ],
- "last_run": "2026-12-05T13:15:51.260974+09:00",
+ "last_run": "2026-12-05T13:20:50.993059+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3163,16 +3163,6 @@
   ]
  ],
  "seen_titles": [
-  "SKT,2027조직개편·임원인사단행…통신·AI사업통합추진체계구축",
-  "SKT는AI수익화,SK스퀘어는반도체투자…성과중심으로조직재편(종...",
-  "SKT,통신·AI묶는'사업총괄'신설…한명진이지휘",
-  "SK세대교체가속…'최태원장녀'최윤정,그룹컨트롤타워수펙스행",
-  "SKT,통신·AI하나로묶는다…'사업총괄'에한명진사장선임",
-  "SKT,'CIC→사업총괄'전환...한명진사업총괄선임",
-  "SKT,2027년조직개편·임원인사…사업총괄에한명진MNOCIC장",
-  "SK텔레콤,통신·AI사업통합지휘…‘사업총괄’신설",
-  "SKT,통신·AI통합체계구축…조직효율화로성장기반강화",
-  "정재헌2년차SKT,통신·AI칸막이허물고수익화고삐",
   "[2027SK인사]③SK텔레콤,통신·AI한데묶는다",
   "SK텔레콤,'사업총괄'신설…통신·AI시너지강화",
   "SK텔레콤,조직개편단행…통신·AI사업총괄체제로성장동력강화",
@@ -6162,7 +6152,17 @@
   "또입장바꾼트럼프\"젠슨황물러나면반도체도없어\"[앵커리포트]",
   "[12월둘째주분양동향]전국9,666가구청약…세종·지방대단지및용...",
   "현대차새만금9조투자로'7만명고용'계획이라는데…전북엔몇명?",
-  "최근주가급락에대응한대만의공매도제한조치의주요내용과시사..."
+  "최근주가급락에대응한대만의공매도제한조치의주요내용과시사...",
+  "\"미국공장안지으면300%관세\"…한국도거론한트럼프",
+  "충남20개사회단체,충효예실천운동나서",
+  "안양시,스마T움축제피나클어워즈특별프로그램부문은상",
+  "트럼프,美현지공장압박재점화…\"최대300%관세\"",
+  "가천대길병원,백령도서AI만성질환관리실증사업본격화",
+  "한준호학력누락에언론도비판\"문제는학벌아닌정직성\"",
+  "순천시,국비8천억시대열었다…미래산업·기업유치로경제대전환...",
+  "中위성도칩사용,‘내연녀매국’궁지몰린黃[트럼프스톡커]",
+  "트럼프“美에공장안지으면300%관세”..SK하이닉스겨냥했나",
+  "계명대동산병원,소아최소침습수술의새로운가능성제시"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
