@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.aitimes.com/news/articleView.html?idxno=218085",
-  "https://www.news1.kr/world/usa-canada/6377066",
-  "https://www.mediapen.com/news/view/1142632",
-  "https://www.kado.net/news/articleView.html?idxno=2089250",
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269463",
-  "https://www.newsmap.co.kr/news/articleView.html?idxno=6307",
-  "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261204027&PRO_CODE=4",
-  "https://zdnet.co.kr/view/?no=20261205100616",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=68974",
   "https://www.mk.co.kr/article/12226799",
   "https://www.joongang.co.kr/article/25484881",
   "https://mhnse.com/news/articleView.html?idxno=1724339",
@@ -3000,9 +2991,18 @@
   "https://www.jemin.com/news/articleView.html?idxno=850283",
   "https://imnews.imbc.com/news/2026/world/article/6871256_36925.html",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879376&plink=ORI&cooper=NAVER",
-  "https://www.newsis.com/view/NISX20261204_0003896649"
+  "https://www.newsis.com/view/NISX20261204_0003896649",
+  "https://www.bigtanews.co.kr/article/view/big202612060001",
+  "https://www.wikitree.co.kr/articles/1180719",
+  "https://www.m-i.kr/news/articleView.html?idxno=2027487",
+  "https://www.jemin.com/news/articleView.html?idxno=850284",
+  "https://www.chosun.com/international/international_general/2026/12/06/CFWY6ZCQ2JBCNK3N3EZTWQ3S2Q/",
+  "https://www.tfmedia.co.kr/news/article.html?no=209503",
+  "https://www.the-today.com/news/articleView.html?idxno=94620",
+  "https://www.hankyung.com/article/2026120616407",
+  "https://www.hankyung.com/article/202612037111H"
  ],
- "last_run": "2026-12-06T07:25:54.678366+09:00",
+ "last_run": "2026-12-06T07:30:53.086215+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3095,15 +3095,6 @@
   ]
  ],
  "seen_titles": [
-  "[AI이슈트렌드]북중정상회담·버핏별세상위권…젠슨황청문회도주...",
-  "\"젠슨황,美의회청문회서'기억안나'138회·'모른다'122회언급\"",
-  "SK하이닉스,59조원규모뉴욕낸드공장건설계획철회",
-  "강원랜드,한국감사인대회서최우수전략혁신기관대상",
-  "신세계그룹,'아마존창업자'베이조스AI기업에지분투자",
-  "정용진의새로운승부수는AI…아마존창업자베이조스기업에도투자",
-  "충북철도망확장‘청신호’...핵심노선4개신규반영",
-  "RE100산단,전력만바꿔서는부족...탄소데이터요건담아야",
-  "현대무벡스,'7천만불수출의탑'…美수출85배폭증이견인",
   "트럼프“반도체지배하는자가미래지배”…TSMC애리조나1.4나노공...",
   "청문회서무너진젠슨황‘AI황제’이미지…‘모르쇠’일관에질타",
   "“돈때문에야구인생에오점”…구자욱SSG행에美日야구팬들도충격...",
@@ -6094,7 +6085,16 @@
   "알파벳,구글클라우드매출103%급증…AI성장성과저평가매력부각",
   "오픈AI·앤트로픽\"인터넷암호약점발견‥내년상반기체계전환\"",
   "\"몇년안에인류멸종\"…잇단'AI파국'경고",
-  "K-양극화에'1인당15만원'전망솔솔…정부는\"논의한바없어\"[국민배..."
+  "K-양극화에'1인당15만원'전망솔솔…정부는\"논의한바없어\"[국민배...",
+  "KB증권,12월첫째주CJ등10종목매수추천",
+  "‘크래시2’로봇형사차연호,알고보니인간미탑재…이민기공감수...",
+  "금천구,서울자치구최초스마트핫팩자판기운영",
+  "일론머스크의스페이스X,AI·스타링크동반확장…2027년우주데이터...",
+  "장남이어차남도…트럼프‘권력인맥’내세워2600억모금추진",
+  "젠슨황,美하원청문회서\"모른다·기억안난다\"답변만260회",
+  "IDB총재,포스코아르헨리튬공장직접찾았다…살타는광산도로에1억...",
+  "현대차싼타페HEV,美판매신기록…연간7만대돌파눈앞",
+  "\"탄압\"vs\"규제필요\"…'만14세미만'SNS규제가능할까[이정우의중..."
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
