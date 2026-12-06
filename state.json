@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257",
-  "https://www.jbnews.com/news/articleView.html?idxno=1517664",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=602771",
-  "https://www.viva100.com/article/20261206500218",
-  "https://www.tournews21.com/news/articleView.html?idxno=149946",
-  "https://www.g-enews.com/view.php?ud=20261206094527598112616b072_1",
-  "https://www.news1.kr/local/incheon/6377393",
-  "https://www.xportsnews.com/article/2226474",
-  "https://www.edaily.co.kr/News/Read?newsId=01312006645675896&mediaCodeNo=257",
   "https://basketkorea.com/news/newsview.php?ncode=1065575469951066",
   "https://biz.sbs.co.kr/article_hub/20000351029?division=NAVER",
   "http://www.whitepaper.co.kr/news/articleView.html?idxno=269488",
@@ -3000,9 +2991,18 @@
   "http://www.breaknews.com/1257180",
   "https://www.khan.co.kr/article/202612062016045",
   "https://www.gpkorea.com/news/articleView.html?idxno=149365",
-  "https://www.wikitree.co.kr/articles/1179768"
+  "https://www.wikitree.co.kr/articles/1179768",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612062009059530149",
+  "http://www.kwangju.co.kr/article.php?aid=1796556000806062277",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879973&plink=ORI&cooper=NAVER",
+  "https://www.g-enews.com/view.php?ud=202612060957255630fda4f5ab74_1",
+  "https://www.etoday.co.kr/news/view/2657389",
+  "https://gj.newdaily.co.kr/site/data/html/2026/12/06/2026120650086.html",
+  "https://www.mbceg.co.kr/post/142688",
+  "http://www.biztribune.co.kr/news/articleView.html?idxno=363850",
+  "http://www.biztribune.co.kr/news/articleView.html?idxno=363851"
  ],
- "last_run": "2026-12-06T20:20:58.890359+09:00",
+ "last_run": "2026-12-06T20:25:46.823250+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3311,15 +3311,6 @@
   ]
  ],
  "seen_titles": [
-  "백악관,젠슨황의회증언앞두고‘지침’전달…“외교·안보영향고...",
-  "SKハイニックスが日本の組織を格上げ次世代製品巡る協力体制強化へ",
-  "[분양캘린더]12월둘째주‘세종스마트시티엘수자인’등9666가구",
-  "12월둘째주전국9666가구청약…세종등대단지3곳공급",
-  "전삼노,반도체성과급전면부정···삼성전자노조,사업부문따라갈...",
-  "[이번주경제]경상수지또신기록세우나…성장률·美금리도주목",
-  "[주간IR일정]LG화학·한미반도체등35건",
-  "대동,재고879억줄여운전자금부담완화…매출처다변화속도",
-  "충북기업71곳'수출의탑'수상…자화전자4억불탑",
   "23년만의가족여행⋯현대차그룹PV5WAV기술영상2관왕",
   "인하대병원,고교생34명에심폐소생술·로봇수술체험교육",
   "[포토]사진가유지훈,2026무주관광사진공모전'대상'…사진으로무주...",
@@ -6310,7 +6301,16 @@
   "정청래민주당전대표,민주당개혁폭탄선언...“김민석,가만있겠나...",
   "경향신문‘의원님은수주왕’,관훈언론상저널리즘혁신부문수상",
   "테슬라는왜한국에서유독잘팔릴까…11만대돌풍의이유",
-  "복잡했던KTX예매,이제이렇게도할수있다"
+  "복잡했던KTX예매,이제이렇게도할수있다",
+  "LG유플러스,고척돔야구중계서‘5G슬라이싱’실증",
+  "의료급여지방비900억미편성…전남광주복지공백우려",
+  "'떨어지는쪽베팅'늘었다…AI수익성이관건",
+  "AI암호해독공포에구글·모질라웹브라우저진영먼저칼빼들었다",
+  "용인건의철도5개,국가계획안에모두올랐다…GTX-F까지",
+  "김한종장성군수,데이터센터·고려시멘트부지활용…미래성장전략...",
+  "시장도마트도'불황'..연말강원경기'한파'",
+  "현대무벡스,수출9676만달러로86%증가…'7000만불수출의탑'수상",
+  "현대차그룹,이동약자기술스토리'더무빙룸'2관왕"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
