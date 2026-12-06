@@ -1,16 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002004",
-  "https://www.asiatime.co.kr/article/20261206500001",
-  "https://www.mt.co.kr/industry/2026/12/06/2026120609073316517",
-  "https://www.fnnews.com/news/202612060922095543",
-  "https://www.xportsnews.com/article/2226279",
-  "https://www.edaily.co.kr/News/Read?newsId=01246406645675896&mediaCodeNo=257",
-  "https://m.sports.naver.com/basketball/article/065/0000305678",
-  "https://news.ifm.kr/news/articleView.html?idxno=486483",
-  "http://www.kjdaily.com/article.php?aid=1796517130694538276",
-  "https://www.ekn.kr/web/view.php?key=20261206022279316",
   "https://www.ziksir.com/news/articleView.html?idxno=155901",
   "http://www.yonhapnewstv.co.kr/news/MYH20261206093048MQP",
   "https://www.ekn.kr/web/view.php?key=20261206028059329",
@@ -3000,9 +2990,19 @@
   "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093317",
   "https://www.g-enews.com/view.php?ud=202612061843267683fbbec65dfb_1",
   "https://thetracker.co.kr/View.aspx?No=4345541",
-  "https://www.etnews.com/20261206000097"
+  "https://www.etnews.com/20261206000097",
+  "https://www.newscj.com/news/articleView.html?idxno=3455135",
+  "http://www.kjdaily.com/article.php?aid=1796550423694656007",
+  "https://www.kbmaeil.com/article/20261206500300",
+  "https://sjbnews.com/news/news.php?number=894576",
+  "https://sjbnews.com/news/news.php?number=894603",
+  "https://sjbnews.com/news/news.php?number=894597",
+  "https://sjbnews.com/news/news.php?number=894578",
+  "https://www.incheonilbo.com/news/articleView.html?idxno=1338701",
+  "https://econotimes.com/Deaton-Says-Bitcoin-Futures-and-ETF-Traders-May-Have-Claims-Over-Dec-2-3-Losses-1783878",
+  "https://sjbnews.com/news/news.php?number=894593"
  ],
- "last_run": "2026-12-06T18:50:53.403686+09:00",
+ "last_run": "2026-12-06T18:55:42.438838+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3371,16 +3371,6 @@
   ]
  ],
  "seen_titles": [
-  "2027학년도경남영재교육대상자선발",
-  "주가뛰자‘금융자산10억’부자54만5000명…처음으로인구1%넘었다",
-  "로보택시경쟁'기술→운영'급진화…한국형산업생태계구축시급",
-  "김종억용인시의원,공공시설운영·기업지원사업사후관리강화당부",
-  "전남광주통합시,‘호남권반도체산단조성’첫추진상황점검…18건...",
-  "삼성전자전삼노,반도체특별성과급지급에제동…DX중심노조로재편",
-  "현대차싼타페HEV,美판매신기록…연간7만대돌파청신호",
-  "아산시,수도권30분대입지승부수…365일복합돔구장유치총력",
-  "오세훈,아시아5개도시순방…미래교통·철도부지개발해법모색",
-  "車업계\"로보택시도입,국내산업생태계참여확대해야\"",
   "美·中로보택시질주하는데...韓,독자산업생태계구축시급",
   "연예계또경사났다…배우♥비연예인'6년열애'결실,오늘(5일)웨딩마...",
   "코스피반등탄력시험대…젠슨황후폭풍·FOMC주목[주간증시전망]",
@@ -6370,7 +6360,17 @@
   "포항철강업계전기료부담…지역차등제인하폭제한전망",
   "9주중2주만돌린스텔란티스윈저공장,3교대축소까지저울질",
   "현대차그룹,‘TheMovingRoom’국내광고·CSR어워드2관왕",
-  "SK하이닉스,24GBLPDDR5X내년생산중단"
+  "SK하이닉스,24GBLPDDR5X내년생산중단",
+  "[농구]가스공사,선두삼성꺾고2연승질주…신인이주영18점",
+  "‘MVP’KIA김도영,2년만에황금장갑되찾나",
+  "대구경북국비23조시대미래위한투자로",
+  "전북자치도·전북TP,AI·SW산업과청년인재를잇는디지털혁신의장...",
+  "새해군산몫국가예산'역대최대'",
+  "이엠엘,새만금공장800억증설투자",
+  "[메아리]환갑의과거와현재·그리고미래",
+  "[항동에서]롤러코스터탄반도체주가'AI버블'때문일까?",
+  "DeatonSaysBitcoin,FuturesandETFTradersMayHaveClaimsOverDec.2",
+  "김제시,2027년국가예산역대최대1조2,315억원확보"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
