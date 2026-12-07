@@ -1,21 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=03247206645676224&mediaCodeNo=257",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002439",
-  "https://www.industrynews.co.kr/news/articleView.html?idxno=90988",
-  "https://gg.newdaily.co.kr/site/data/html/2026/12/07/2026120750275.html",
-  "http://www.metroseoul.co.kr/article/20261207500472",
-  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043388",
-  "https://www.etnews.com/20261207000412",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=891280",
-  "https://kookbang.dema.mil.kr/newsWeb/20261208/1/ATCE_CTGR_0020010031/view.do",
-  "https://www.mediawatch.kr/news/article.html?no=262042",
-  "https://www.ccdn.co.kr/news/articleView.html?idxno=1116064",
-  "https://www.ccdn.co.kr/news/articleView.html?idxno=1116059",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4123220",
-  "https://www.thepowernews.co.kr/view.php?ud=202612071547304871de3f0aa1be_7",
-  "https://www.itdaily.kr/news/articleView.html?idxno=243512",
   "https://www.ddaily.co.kr/page/view/2026120715444386326",
   "https://www.seoultimes.news/news/article.html?no=2000103204",
   "https://www.seoul.co.kr/news/society/2026/12/07/20261207500216?wlog_tag3=naver",
@@ -3000,15 +2985,26 @@
   "https://www.ppss.kr/news/articleView.html?idxno=325205",
   "https://www.mediatoday.co.kr/news/articleView.html?idxno=338978",
   "https://www.newsis.com/view/NISX20261204_0003896642",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16295462"
+  "https://www.topstarnews.net/news/articleView.html?idxno=16295462",
+  "https://www.news1.kr/it-science/cc-newmedia/6377380",
+  "https://www.newsis.com/view/NISX20261207_0003898562",
+  "https://www.ddaily.co.kr/page/view/2026120617582377428",
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261206.99099001767",
+  "https://www.econovill.com/news/articleView.html?idxno=759746",
+  "https://www.etnews.com/20261204000324",
+  "https://www.asiatime.co.kr/article/20261204500183",
+  "https://www.aitimes.com/news/articleView.html?idxno=218151",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890777",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000002803",
+  "https://www.tenasia.co.kr/article/2026120750944",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=891342",
+  "https://www.fntoday.co.kr/news/articleView.html?idxno=404394",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881679&plink=ORI&cooper=NAVER",
+  "https://www.khan.co.kr/article/202612072032005"
  ],
- "last_run": "2026-12-07T20:31:04.336214+09:00",
+ "last_run": "2026-12-07T20:35:54.281955+09:00",
  "initialized": true,
  "recent_sigs": [
-  [
-   "2026-12-07T14:30:32.861323+09:00",
-   "로봇부터 산은 성심당 휴머노이드까지 물류 포럼 만드는"
-  ],
   [
    "2026-12-07T14:35:24.439897+09:00",
    "성장률 나머지 1년 제자리 끌어올린 넘게 제조업은 반도체가"
@@ -3556,24 +3552,13 @@
   [
    "2026-12-07T20:20:24.974334+09:00",
    "조난당한 영양 공급 현장 굴러가 사람에 재난 먹는 스스로"
+  ],
+  [
+   "2026-12-07T20:35:20.356455+09:00",
+   "임용 전남광주시 2명 출신 삼전닉스 건설 행정 지원"
   ]
  ],
  "seen_titles": [
-  "정부‘AI안전’정책·거버넌스개편작업막바지…“이르면이달초안...",
-  "외국인관광객,서울만말고지방에도…비자풀고공항·숙박인프라확...",
-  "지니너스,AI플랫폼'인텔리빌'로유방암신규타깃5종발굴",
-  "[집중취재]나스닥'하루23시간'거래…서학개미영향은?",
-  "[뱅크NOW]KB금융·국민은행·신한은행·하나금융·우리금융·우리은행",
-  "AI에새암호도뚫릴까…KISA\"당장실질적위협아냐\"",
-  "순천향대천안병원,전공의AI실무역량높인다",
-  "우진산전,제조현장에AI입힌다…사내'AI서포터즈'혁신과제78건...",
-  "남양주시,내년국비·교부세등1조6603억원확보",
-  "한국인터넷진흥원,지능형CCTV성능시험에건설·공사장환경분야신...",
-  "인천시,인도와첨단산업협력확대…송도바이오에인도인재접목",
-  "마키나락스,K-DEX2026서함정정비·국방도면AI선보인다",
-  "李대통령,택시바가지요금'삼진아웃제'주문…\"나라망신시켜선안돼...",
-  "대조할단서·셈할능력이길찾는열쇠",
-  "[증시인싸잇]오늘의종목-LS,美에너지인프라규제완화수혜기대...",
   "충남아산,충남AI플랫폼출범과함께지역인공지능(AI)혁신협력강화",
   "순천향대천안병원,AI로미래의료이끌전공의역량키운다",
   "눈꽃트리부터회전목마까지…'2026ACC윈터페스타'개최",
@@ -6558,7 +6543,22 @@
   "한국·일본초고령사회통신피해막는다...보호제도운영사례공유",
   "EBS사장선임때'후보자별교육철학'분석주문",
   "[오늘의주요일정]과기정통부·방미통위·개보위(12월7일월요일)",
-  "수원이정효,4년만에K리그2감독상…서울이랜드에울레르MVP"
+  "수원이정효,4년만에K리그2감독상…서울이랜드에울레르MVP",
+  "우체국알뜰폰가입하면골드바추첨기회…우본,연말경품행사",
+  "의혹나흘만에공개사과한한준호…사퇴압박에도청문회'정면돌파'",
+  "통신고객을AI고객으로…통신3사조직개편에담긴전략[IT클로즈업]",
+  "대기업인사마무리…부울경출신약진",
+  "SKTㆍKTㆍLG유플내년비즈니스준비는?",
+  "박윤영號KT,내년AX성과시험대…통신은수익성초점",
+  "5연임'윤호영'·첫연임행장'최우형'…카뱅·케뱅,재신임기로",
+  "KT,임원25%줄이고AX조직재편…\"젊은리더·실행중심확실성장\"",
+  "KT의'선택과집중'…임원줄이고AX조직확대",
+  "\"AI가암호풀기시작했다\"…美정보기관,빅테크연구까지통제",
+  "'리트만점자'만났던백지연\"인터뷰중거짓말드러나게돼\"('지금')",
+  "파이오링크,AI추론에보안기술결합…망고부스트와맞손",
+  "영등포구,겨울철미세먼지집중관리…내년3월까지계절관리제시행",
+  "[단독]중국산테슬라'FSD'재신청…'핵심자료'는뺐다",
+  "전남광주시,삼전닉스출신2명임용…반도체팹건설‘행정지원’속..."
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
