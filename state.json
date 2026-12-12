@@ -1,16 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.mk.co.kr/article/12232004",
-  "https://www.joongang.co.kr/article/25486955",
-  "https://www.newspenguin.com/news/articleView.html?idxno=22568",
-  "https://www.fnnews.com/news/202612111517045354",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887156&plink=ORI&cooper=NAVER",
-  "https://www.joongang.co.kr/article/25486954",
-  "http://www.kwangju.co.kr/article.php?aid=1797033600806220026",
-  "https://www.bloter.net/news/articleView.html?idxno=681121",
-  "https://www.khan.co.kr/article/202612120900045",
-  "http://www.inews24.com/view/2036653",
   "https://www.gosiweek.com/article/1065602767845442",
   "https://www.news1.kr/it-science/internet-platform/6384634",
   "https://view.asiae.co.kr/article/2026121208440388493",
@@ -3000,9 +2990,19 @@
   "http://www.choicenews.co.kr/news/articleView.html?idxno=173986",
   "https://www.edaily.co.kr/News/Read?newsId=01174246645678192&mediaCodeNo=257",
   "https://www.etoday.co.kr/news/view/2660088",
-  "https://www.mk.co.kr/article/12232755"
+  "https://www.mk.co.kr/article/12232755",
+  "https://www.fnnews.com/news/202612130840096167",
+  "http://www.yonhapnewstv.co.kr/news/MYH202612130843127Qz",
+  "https://www.ytn.co.kr/_ln/0104_202612130843475553",
+  "https://www.edaily.co.kr/News/Read?newsId=01177526645678192&mediaCodeNo=257",
+  "https://www.munhwa.com/article/11638240",
+  "https://www.dt.co.kr/article/12100267",
+  "http://coinreaders.com/278300",
+  "https://www.aitimes.com/news/articleView.html?idxno=218381",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390012.html",
+  "https://www.hankyung.com/article/2026121361727"
  ],
- "last_run": "2026-12-13T08:40:55.589157+09:00",
+ "last_run": "2026-12-13T08:45:52.575940+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3095,16 +3095,6 @@
   ]
  ],
  "seen_titles": [
-  "관세에도美수출‘쑥’…철강株‘반전시나리오’",
-  "총선전‘민심전초전’벌써다섯명출사표…뜨거운강릉보궐",
-  "[기후·멸종콕콕]\"한국,수십년간화석연료에묶일것\"",
-  "꿈꾸던'성투'를못했다면...'전문가'를욕하기전에꼭돌아봐야할한...",
-  "[AFTER8SPECIAL]\"돈안받고더일할게\"주35시간깨졌다…독일차노...",
-  "빗길에서더강했다…2.7억‘회장님차’벤츠S-580타보니[주말車담...",
-  "미국은왜중국을막지못하는가",
-  "피앤에스로보틱스,美병원서워크봇문의…내년공급가능성",
-  "복부수술후기침·변비가위험한이유",
-  "\"해킹넘어맞춤형사기까지\"…AI로더교묘해진사이버범죄",
   "대학진학앞둔수험생마약예방교육강화…정부,정시대입박람회서...",
   "오픈AI'GPT-6.3아스트라'공개…영상·음성직접이해",
   "中군용휴머노이드로봇첫공개…美와AI분쟁심화되나[시사쇼]",
@@ -6094,7 +6084,17 @@
   "아마존,다시가정용휴머노이드눈독...승부수통할까",
   "SKT,AI맞춤추천기술로구매전환율50%↑",
   "“오픈AI,첫AI하드웨어연내공개무산⋯내년으로연기”",
-  "황보라도통크게쏠까…예식비다내준하정우,오늘♥차정원과결혼"
+  "황보라도통크게쏠까…예식비다내준하정우,오늘♥차정원과결혼",
+  "해진공\"해운·항만·물류인공지능전환지원대상확대\"",
+  "연말'산타랠리'올까…AI불안·美긴축에안갯속",
+  "\"오픈AI,내년초기업공개추진...매출부진이걸림돌\"",
+  "美트럼프리조트서G20내일개막…시험대오른다자주의",
+  "[기고]공장멈춘사이버공격,기업보안경영과국가사이버안보컨트롤...",
+  "[김동준의서울인사이드]서울시7급고득점자급증,AI부정검증해야",
+  "[서학개미생존공식]오라클부도확률29%…서학개미인버스로갈아탔...",
+  "오픈AI,기업용제품매출목표42%미달…내년상반기IPO추진",
+  "달러강해지는데환율은1550원→1320원대…반도체의힘",
+  "1700조몸값인정받을까…오픈AI,내년초상장서두른다"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
