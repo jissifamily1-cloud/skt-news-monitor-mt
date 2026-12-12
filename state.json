@@ -1,16 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.khan.co.kr/article/202612111945001",
-  "https://econotimes.com/OpenAI-Reports-ChatGPT-and-Codex-Requests-Averaged-2-9-Watt-Hours-1785613",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736663",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736661",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736687",
-  "https://www.fnnews.com/news/202612111839401747",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1734448",
-  "https://www.gpkorea.com/news/articleView.html?idxno=149566",
-  "https://www.newscj.com/news/articleView.html?idxno=3456847",
-  "https://isplus.com/article/view/isp202612110130",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736713",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736710",
   "https://www.aflnews.co.kr/news/articleView.html?idxno=333621",
@@ -3000,9 +2990,19 @@
   "https://news.tf.co.kr/read/world/2400284.htm",
   "https://biz.heraldcorp.com/article/10967441",
   "https://biz.heraldcorp.com/article/10967434",
-  "https://zdnet.co.kr/view/?no=20261211145916"
+  "https://zdnet.co.kr/view/?no=20261211145916",
+  "https://www.mediafine.co.kr/news/articleView.html?idxno=96827",
+  "https://www.jibs.co.kr/news/articles/articlesDetail/68562?feed=na",
+  "https://www.sentv.co.kr/article/view/sentv202612120019",
+  "https://www.jasm.co.kr/news/view/328098/?sc=Naver",
+  "http://mcnews.co.kr/87043",
+  "https://www.khan.co.kr/article/202612121133001",
+  "https://www.news1.kr/economy/idustry-trade/6384544",
+  "https://www.seoul.co.kr/news/economy/2026/12/11/20261211500307?wlog_tag3=naver",
+  "https://www.sisajournal.com/news/articleView.html?idxno=396272",
+  "https://www.hankyung.com/article/202612115312O"
  ],
- "last_run": "2026-12-12T11:30:57.822127+09:00",
+ "last_run": "2026-12-12T11:35:41.046700+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3195,16 +3195,6 @@
   ]
  ],
  "seen_titles": [
-  "여수서‘딥페이크’불법합성물제작한중학생입건",
-  "OpenAIReportsChatGPTandCodexRequestsAveraged2.9Watt-Hours",
-  "젠슨황,열흘새세번째청문회…“불륜은보안상판단착오”",
-  "데이터센터행정사무조사안가결…부담커진우지사",
-  "“섬진강염해…하류유량,재산정선행돼야”",
-  "업비트·빗썸,비트코인새콜드월렛으로옮긴다",
-  "네이버AI에이전트'버드',이르면내주출시…추천부터구매·예약까지",
-  "신구대사진졸업전'49개의시선'…12월젊은예술가들의전시잇따라",
-  "포스코그룹,차기회장선임앞두고실무임원인사…AX·GX강화",
-  "“AI로1등하면꿈꾸던어른이겠냐”…저스티스,머무르저격했나[왓IS...",
   "‘인공지능·디지털수업혁신나눔축제’개최",
   "울산소방,AI드론인명구조시연…내년현장투입",
   "\"초광역특구법,농지·용수앗아가고농촌공동체파괴\"",
@@ -6194,7 +6184,17 @@
   "\"오토파일럿오작동으로사망\"미국서테슬라상대소송",
   "스카라무치“비트코인3만달러대쉽게갈수도”…‘항복매도’경고...",
   "5만달러못넘는비트코인…美‘3배베팅’ETF도상장부터쓴맛[크립...",
-  "[현장]국산AI키우는국민…'모두의AI'첫걸음"
+  "[현장]국산AI키우는국민…'모두의AI'첫걸음",
+  "비트코인3만달러초반까지하락전망…스카라무치\"추가하락가능성...",
+  "이재용딸이원주구글입사...장남은전쟁인접국UAE파병자원",
+  "PS586만원시대,소니·MS클라우드게임으로눈돌려",
+  "이재용회장장녀이원주,구글본사입사…미실리콘밸리서근무",
+  "엔지니어링협회·SCLKOREA,공동세미나개최",
+  "이재용삼성전자회장장녀이원주씨구글입사",
+  "산업부,'AI해킹·안경'신종기술유출대응간담회…'민·관협력강...",
+  "AI해킹에AI안경까지…첨단기술유출위협에범정부대응",
+  "'삼우산기'K-ESG경영혁신대상국회행정안전위원장표창",
+  "스콘에이아이,글로벌스타트업페스티벌‘컴업(COMEUP)2026’참가..A..."
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
