@@ -1,16 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.veritas-a.com/news/articleView.html?idxno=644041",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506203",
-  "https://www.newsis.com/view/NISI20261218_0021573121",
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2321709",
-  "https://www.gokorea.kr/news/articleView.html?idxno=889577",
-  "https://www.mt.co.kr/tech/2026/12/17/2026121712224147012",
-  "https://www.edaily.co.kr/News/Read?newsId=03903206645679832&mediaCodeNo=257",
-  "https://www.newsis.com/view/NISX20261218_0003915597",
-  "https://www.mk.co.kr/article/12238026",
-  "https://www.hankyung.com/article/2026121895736",
   "https://www.hankyung.com/article/2026121895101",
   "https://www.mk.co.kr/article/12238030",
   "https://www.mk.co.kr/article/12238033",
@@ -3000,9 +2990,19 @@
   "https://www.ytn.co.kr/_ln/0104_202612190730536155",
   "https://www.g-enews.com/view.php?ud=202612190726347361e250e8e188_1",
   "https://www.tenasia.co.kr/article/2026121897254",
-  "https://www.etoday.co.kr/news/view/2662888"
+  "https://www.etoday.co.kr/news/view/2662888",
+  "https://www.jemin.com/news/articleView.html?idxno=853116",
+  "https://www.newspim.com/news/view/20261219000051",
+  "https://www.christiantoday.co.kr/news/379427",
+  "https://www.kbmaeil.com/article/20261219500018",
+  "https://www.christiantoday.co.kr/news/379435",
+  "https://www.etoday.co.kr/news/view/2662932",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190008&t=NN",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4450437",
+  "https://www.ytn.co.kr/_ln/0104_202612190737110254",
+  "https://biz.heraldcorp.com/article/10974547"
  ],
- "last_run": "2026-12-19T07:36:04.910241+09:00",
+ "last_run": "2026-12-19T07:41:08.542089+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3051,16 +3051,6 @@
   ]
  ],
  "seen_titles": [
-  "이화여대한국제약바이오협회와AI신약개발협력나선다..'공동연구/전...",
-  "이화여대,LMO안전관리최우수기관선정,과기정통부장관표창수상",
-  "방미통위,AI·디지털기반미래인재양성성과공유회개최",
-  "대전자살률30.5%감소'국무총리표창'…충북,충남등예방관리책서...",
-  "네이버클라우드,국가AI전략위에'민군협력AIDC'소개…\"군은통제,민...",
-  "네이버클라우드,'각세종'찾은AI전략위에'민군협력AIDC'소개",
-  "AI데이터센터부터회사채까지투자…ETF8종목,22일상장",
-  "SK네트웍스,1280억들여물류기업인수…\"반도체·배터리물류강화\"",
-  "마이크론호실적도'반도체투심'못살렸다",
-  "SK스퀘어,비핵심계열사정리속도…AI·반도체투자에집중",
   "서울대,LG와'로봇연구소'세운다",
   "[포토]결혼·그림·와인,샴페인터트린하정우",
   "[포토]하정우그림들어간샴페인출시",
@@ -6050,7 +6040,17 @@
   "한미정상회담맞춰통상수장방미...\"비관세장벽논의\"",
   "양자컴퓨팅주,보안·기술주랠리에일제히폭등…아르킷25%·리게티17...",
   "子하정우장가보내더니…김용건,통큰씀씀이\"민폐끼치면안돼\"('...",
-  "AI에이전트도거래하는시대...'에이전틱'경제본격화"
+  "AI에이전트도거래하는시대...'에이전틱'경제본격화",
+  "화웨이,내년AI반도체200만개공급도전…엔비디아빈자리노린다",
+  "트럼프\"젠슨황과대리인통해소통\"",
+  "[김호승목사의시대와복음｜성탄특별칼럼]세상은여전히어두운데,...",
+  "뉴욕증시사흘째상승…다우600P·나스닥1.9%↑",
+  "“내가AI부리고있는데,어떻게AI섬긴다는말입니까?”",
+  "美,메가스피드인니법인등47곳수출블랙리스트추가…韓기업도포...",
+  "뉴욕증시,기술주반등에사흘연속상승…나스닥1.92%↑",
+  "900억弗무역적자에주한미군까지…마러라고서드러난트럼프의'동맹...",
+  "백악관,한미회담전기존성과자료...알래스카500억불또거론",
+  "李대통령면전에“받은만큼갚아야”따진트럼프…주한미군철수도..."
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
