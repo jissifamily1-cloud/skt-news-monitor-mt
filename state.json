@@ -1,13 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.ddaily.co.kr/page/view/2026121710220496343",
-  "https://kr.aving.net/news/articleView.html?idxno=1818299",
-  "https://www.ddaily.co.kr/page/view/2026121710192270138",
-  "https://econotimes.com/Four-U-S-States-Sue-16-AI-Linked-Entities-Over-AI-Safety-Risks-1787538",
-  "https://www.edaily.co.kr/News/Read?newsId=02194326645679504&mediaCodeNo=257",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=283970",
-  "https://www.edaily.co.kr/News/Read?newsId=02023766645679504&mediaCodeNo=257",
   "https://news.jtbc.co.kr/article/NB12333392?influxDiv=NAVER",
   "https://www.inven.co.kr/webzine/news/?news=324660",
   "http://coinreaders.com/279293",
@@ -3000,9 +2993,16 @@
   "https://www.newspim.com/news/view/20261219000138",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723993",
   "https://weeklytrade.co.kr/news/view.html?no=102838",
-  "https://www.yna.co.kr/view/AKR20261219057000007?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261219057000007?input=1195m",
+  "http://www.osen.co.kr/article/G1112925366",
+  "https://www.mydaily.co.kr/page/view/2026121917231633015",
+  "https://www.yna.co.kr/view/AKR20261219051752007?input=1195m",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=896305",
+  "https://weeklytrade.co.kr/news/view.html?no=102839",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565287",
+  "https://www.xportsnews.com/article/2230122"
  ],
- "last_run": "2026-12-19T18:41:04.005086+09:00",
+ "last_run": "2026-12-19T18:45:53.147597+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3079,13 +3079,6 @@
   ]
  ],
  "seen_titles": [
-  "애플,'비전프로'美매장99%서온라인픽업중단…AI스마트글래스집...",
-  "못지킨새해결심'반품'하고다시세운다…오픈AI,성수동에챗GPT'닷...",
-  "엔비디아의존도낮추는일론머스크…스페이스X,브로드컴손잡고맞춤...",
-  "FourU.S.StatesSue16AI-LinkedEntitiesOverAISafetyRisks",
-  "\"AI로러시안룰렛\"…美4개주,오픈AI·앤트로픽개발중단소송",
-  "BitcoinHoldsNear$44,000asETFOutflowsandQuantumRisksWeighonMa",
-  "\"내년상반기AI기업IPO집중…비트코인투자위축\"",
   "손짓읽고비밀번호뚫었다…'아스트라'에보안비상[소셜픽]",
   "AI한테\"해줘\"했더니승리?현실판'입롤'에라이엇\"정지\"",
   "양자컴퓨터없이비트코인해킹가능해지나…중국연구원이공개한AI암...",
@@ -6078,7 +6071,14 @@
   "[AI상보]'박지수맹활약'KB,신한은행80-77제압…공동선두도약",
   "\"모델좋아질수록한작업에필요한에이전트수도줄어들것\"",
   "트럼프,한국에대한안보와통상을하나의패키지로묶다",
-  "[프로농구수원전적]LG101-90kt"
+  "[프로농구수원전적]LG101-90kt",
+  "17점23리바운드10도움5스틸'마레이,공수완벽지배!LG,배스37점폭...",
+  "마레이17점23리바운드10어시스트5스틸미쳤다!유기상+양홍석42점합...",
+  "워니'역대최다'10호트리플더블달성한SK,DB에역전승(종합2보)",
+  "民,전남광주통합후첫당원대회…지역현안보다'사법개혁'부각",
+  "베트남,중고디지털기술제품수입금지시행규칙공포",
+  "“회장님,존경합니다”1위이재용…최태원,3위→2위도약",
+  "임영웅,하정우결혼식에뜨자'술렁'…어떤인연이길래?[이슈돋보기]"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
