@@ -1,18 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://daily.hankooki.com/news/articleView.html?idxno=1437111",
-  "https://magazine.hankyung.com/business/article/202612190015b",
-  "https://www.nongmin.com/article/20261216500346",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=174173",
-  "http://coinreaders.com/279902",
-  "https://www.thepublic.kr/news/articleView.html?idxno=332156",
-  "https://www.sedaily.com/article/20128686",
-  "https://www.sportsworldi.com/newsView/20261219502711",
-  "https://www.newspim.com/news/view/20261218001077",
-  "https://www.newspim.com/news/view/20261218001058",
-  "https://www.newspim.com/news/view/20261218001097",
-  "https://zdnet.co.kr/view/?no=20261218171901",
   "https://www.kbmaeil.com/article/20261219500031",
   "https://www.g-enews.com/view.php?ud=202612190048274551ea14faf6f5_1",
   "https://www.ajunews.com/view/20261218102004324",
@@ -3000,9 +2988,21 @@
   "https://www.jemin.com/news/articleView.html?idxno=853409",
   "https://www.ytn.co.kr/_ln/0105_202612200640007999",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=896259",
-  "https://www.ytn.co.kr/_ln/0102_202612200642153683"
+  "https://www.ytn.co.kr/_ln/0102_202612200642153683",
+  "https://www.sportsseoul.com/news/read/1657655",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=103521",
+  "https://www.jemin.com/news/articleView.html?idxno=853411",
+  "https://www.mt.co.kr/society/2026/12/20/2026121814483083449",
+  "https://www.yna.co.kr/view/AKR20261210140500052?input=1195m",
+  "https://view.asiae.co.kr/article/2026121908441586695",
+  "https://www.ytn.co.kr/_ln/0104_202612200647157580",
+  "http://www.newsbrite.net/news/articleView.html?idxno=202214",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=637838",
+  "https://www.yna.co.kr/view/AKR20261218164900003?input=1195m",
+  "https://www.yna.co.kr/view/AKR20261219030800030?input=1195m",
+  "https://www.mt.co.kr/estate/2026/12/20/2026121817251898339"
  ],
- "last_run": "2026-12-20T06:45:53.370155+09:00",
+ "last_run": "2026-12-20T06:51:08.365827+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3040,21 +3040,21 @@
   [
    "2026-12-20T06:35:21.799239+09:00",
    "들썩인 쌓이고 성과급에 오름폭 집값 줄었다 매물 벨트 경기"
+  ],
+  [
+   "2026-12-20T06:50:29.238039+09:00",
+   "7명 먼저 소비자 하면 국내 떠올려 10명 테슬라"
+  ],
+  [
+   "2026-12-20T06:50:29.238039+09:00",
+   "선점 시대 경쟁 슈트 패션업계 로봇도 입는 전용"
+  ],
+  [
+   "2026-12-20T06:50:29.238039+09:00",
+   "가로막는 줄일 추락 건설사고 규제 위험 1순위"
   ]
  ],
  "seen_titles": [
-  "여전한외국인순매도...美연준추가긴축우려덜고투심반전될까",
-  "과천서압구정까지21분…8.5조철도사업본격화",
-  "철조망대신스마트폰으로소관리…‘가상울타리’뜬다",
-  "美의회,\"중국차수입·판매금지\"법안의결",
-  "목표가반토막난비트코인…2027년반등조건3가지",
-  "LG클라우드PC해킹'불똥'…LG전자·엔솔등4개사임직원계정유출",
-  "“모두의AI,실적따라지원액차등배분”…3社이용자확대전략은[빛...",
-  "벌써기다려지는봄…내년프로야구,역대가장일찍찾아온다",
-  "[AI프리뷰]19일KBLKCC-현대모비스전,베즐리합류모비스와롱·킹의...",
-  "[AI프리뷰]19일KBLSK-DB전,'SK에전패'DB강상재복귀효과누릴까",
-  "[AI프리뷰]19일KBLKT-LG전,'절정의슛감각'베스'4연승도전'LG막...",
-  "하늘에서나무베고나른다…‘벌목전기드론’등장",
   "서학개미이달도美주식3조원순매수…엔비디아1위",
   "[수송보국②]메가캐리어에물류·항공우주경쟁력더한다…한진의성장...",
   "라이나생명,국내보험사최초AI비서'피클'과맞손",
@@ -6042,7 +6042,19 @@
   "대만반도체우회수출조사착수…미국,12개기업·개인무역제한",
   "8.4억명일자리위협...직업별'AI노출도'는？",
   "반도체넘어물류까지…SK네트웍스의1280억승부수",
-  "미중은무인택시달리는데...한국자율주행'걸음마'"
+  "미중은무인택시달리는데...한국자율주행'걸음마'",
+  "‘구자욱쇼크’삼성,왕조재건에빨간불?‘美도주목’후라도·디...",
+  "[월드프리즘]안전명분인가,경쟁사'발목잡기'인가…앤트로픽,차세...",
+  "오픈AI,처음접한반도체성능97%구현…28시간만에추론코드개발",
+  "기촉법마저일몰위기…파병연장안도국회파행에표류",
+  "[K-힙스터]67년간전통가곡한길…'만년기쁨노래'잇는조순자명인",
+  "G20서도화두된AI위험성…핵심인프라위협이유[시사쇼]",
+  "엔비디아이사회,의회에서한...\"젠슨황복귀,어쩔수없었다\"",
+  "코오롱,마러라고한-미정상회담기념골프세트트럼프에전달",
+  "현대모비스5%대상승…자율주행주대체로혼조",
+  "\"국내소비자10명중7명,전기차하면테슬라먼저떠올려\"",
+  "\"로봇도옷입는시대\"…패션업계,'로봇전용슈트'선점경쟁",
+  "건설사고1순위'추락'…위험줄일로봇가로막는규제"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
