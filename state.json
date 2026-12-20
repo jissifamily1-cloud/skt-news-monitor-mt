@@ -1,13 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/20/2026122090020.html",
-  "https://www.hankyung.com/article/202612190238i",
-  "http://www.smedaily.co.kr/news/articleView.html?idxno=367759",
-  "https://www.joongangenews.com/news/articleView.html?idxno=572343",
-  "https://www.etnews.com/20261220000044",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=896266",
-  "https://kpenews.com/View.aspx?No=4366665",
   "https://www.press9.kr/news/articleView.html?idxno=90543",
   "https://www.m-i.kr/news/articleView.html?idxno=2033160",
   "https://www.mt.co.kr/industry/2026/12/20/2026122009314679417",
@@ -3000,27 +2993,18 @@
   "https://www.kyeongin.com/article/1777173",
   "http://www.paxetv.com/news/articleView.html?idxno=289879",
   "http://www.inews24.com/view/9990125",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4450515"
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4450515",
+  "https://www.m-i.kr/news/articleView.html?idxno=2033152",
+  "https://www.ksmnews.co.kr/news/view.php?idx=634160",
+  "https://www.tenasia.co.kr/article/2026122013994",
+  "https://www.g-enews.com/view.php?ud=202612202035295837cd0bfacc1c_1",
+  "https://kjmbc.co.kr/NewsArticle/1551090",
+  "https://www.irobotnews.com/news/articleView.html?idxno=50192",
+  "https://biz.heraldcorp.com/article/10975256"
  ],
- "last_run": "2026-12-20T20:40:57.103060+09:00",
+ "last_run": "2026-12-20T20:45:56.074057+09:00",
  "initialized": true,
  "recent_sigs": [
-  [
-   "2026-12-20T14:40:29.213697+09:00",
-   "지역 신성 데이터센터산업"
-  ],
-  [
-   "2026-12-20T14:40:29.213697+09:00",
-   "패션 로봇도 승부수 입는다 의류"
-  ],
-  [
-   "2026-12-20T14:40:29.213697+09:00",
-   "엔씽 실증 비앤비스틸 수직농장 로봇이 돌입 들어간다 자동화"
-  ],
-  [
-   "2026-12-20T14:45:28.846377+09:00",
-   "지속 구글 확장 서비스 기술 공유 빅테크 경쟁 앤트로픽은"
-  ],
   [
    "2026-12-20T14:50:27.740180+09:00",
    "시대 검색광고 수익원 광고 찾는 답변 저무나 구글"
@@ -3287,13 +3271,6 @@
   ]
  ],
  "seen_titles": [
-  "DB하이텍,전력반도체승부수…AI시대새성장동력확보",
-  "\"개장7년,다시찾는곳으로\"…경남로봇랜드의새10년전략",
-  "96·97총파업30주년...권영길\"AI,누가생산하고관리하느냐가핵심...",
-  "[교육소식]충북교육청,유아생활교육영상2종개발등",
-  "대구보건대최고위과정19기50명수료...발전기금1000만원전달",
-  "\"AI활용사이버공격넉달새91배로급증\"…\"정점안왔다\"",
-  "트럼프가콕집은‘900억달러’…그의계산서에서빠진5가지",
   "D램시장1조달러시대열린다",
   "신한카드,에이전틱AI얼라이언스생태계분과표창",
   "한미정상회담평가…與“한미동맹발전의지확인”VS野“마러라고...",
@@ -6286,7 +6263,14 @@
   "[프로필]홍성호오산시부시장",
   "류재철의LG전자,'990g'16인치노트북…'LG그램프로'내달출시",
   "2억원대中전기차'브레이크결함'⋯2만5000대리콜",
-  "이형일,경제현안간담회서산업부·노동부와초광역특구추진논의"
+  "이형일,경제현안간담회서산업부·노동부와초광역특구추진논의",
+  "홍범식LG유플러스대표,신임임원들과'희망산타'로변신",
+  "영남이공대이명섭교수,AI인재양성공로로원주시장표창",
+  "전청조,51조잔고보여주고돈보냈는데…남현희통장에찍힌금액('이...",
+  "정년연장영향부터따진다…당정,상생고용추진단신설",
+  "특별시장에게쏟아진질문들..서남권의미래는?",
+  "中정부,2년간휴머노이드로봇'국가표준'대대적수립",
+  "정부,초광역특구추진방안논의…주52시간제예외적용쟁점"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
