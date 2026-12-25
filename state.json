@@ -1,13 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.seoul.co.kr/news/publicnews/local_govern/today_local/2026/12/25/20261225022002?wlog_tag3=naver",
-  "https://www.newsis.com/view/NISX20261225_0003923837",
-  "https://www.seoul.co.kr/news/life/publication-literature/2026/12/25/20261225017001?wlog_tag3=naver",
-  "https://www.seoul.co.kr/news/international/china/2026/12/25/20261225012007?wlog_tag3=naver",
-  "https://www.seoul.co.kr/news/life/publication-literature/2026/12/25/20261225017003?wlog_tag3=naver",
-  "https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/25/20261225019004?wlog_tag3=naver",
-  "https://www.ajunews.com/view/20261225020408275",
   "https://www.seoul.co.kr/news/plan/human-AI-theLaw/2026/12/25/20261225002001?wlog_tag3=naver",
   "https://www.ajunews.com/view/20261225015713274",
   "https://www.seoul.co.kr/news/politics/president/2026/12/25/20261225006004?wlog_tag3=naver",
@@ -3000,9 +2993,16 @@
   "https://www.mk.co.kr/article/12242918",
   "https://www.getnews.co.kr/news/articleView.html?idxno=892018",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=898419",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297312&CMPT_CD=P0010"
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297312&CMPT_CD=P0010",
+  "http://www.newstown.co.kr/news/articleView.html?idxno=726802",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898421",
+  "https://www.khan.co.kr/article/202612251624001",
+  "https://www.seoul.co.kr/news/peoples/2026/12/25/20261225023007?wlog_tag3=naver",
+  "https://www.todayenergy.kr/news/articleView.html?idxno=307528",
+  "https://www.etoday.co.kr/news/view/2665366",
+  "https://www.sedaily.com/article/20131087"
  ],
- "last_run": "2026-12-25T16:25:53.917631+09:00",
+ "last_run": "2026-12-25T16:31:19.862955+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3132,16 +3132,17 @@
   [
    "2026-12-25T16:20:32.169555+09:00",
    "나설 규제법 조치 대응 강력한 서명한다 트럼프"
+  ],
+  [
+   "2026-12-25T16:30:46.190845+09:00",
+   "5개년 17개 성장산업에 확정 투자 1320조 계획"
+  ],
+  [
+   "2026-12-25T16:30:46.190845+09:00",
+   "1320조원 전략사업에 피지컬AI 5년간 투자"
   ]
  ],
  "seen_titles": [
-  "우성진동구청장“대구K2부지에AI·물류·관광신도시…민간이판...",
-  "트럼프\"대중반도체수출통제법곧서명\"…중국반발할듯(종합)",
-  "“모든국민은정보활동에협력”…중국의기막힌첩보전",
-  "대만,설날에전국민40만원‘AI배당금’",
-  "[책꽂이]",
-  "한강서들린‘풍덩’소리에1분만에출동한구조드론",
-  "포항제철소,한파대응체계가동…작업전건강확인부터설비동파예...",
   "저작권료받는‘AI가수’…“사람의창작기여도측정중요해져”[人...",
   "포항TP,AI인재양성넘어창업·취업까지…지역산업인력공급체계구...",
   "李,한은겨냥“독립성,소재지로결정되는것아니다”정면돌파",
@@ -6134,7 +6135,14 @@
   "신간다이제스트",
   "전남광주특별시,2028G20정상회의유치본격화…320만시민과도전",
   "태안해상침몰어선실종자,신안서시신으로발견",
-  "행정기관이전?진짜옮겨야할건공영방송이다"
+  "행정기관이전?진짜옮겨야할건공영방송이다",
+  "중국,AI에이전트와함께하는1인기업1,600만개",
+  "메타AI안경,네덜란드서판매금지…사생활침해우려확산",
+  "대미투자해도‘무역적자’압박…언제까지한국의‘기여’만강조해...",
+  "“사람이자산”…리더급국가과학기술자17인첫선정",
+  "EU,다음달20일부터사이버보안강화한MR발효",
+  "日,반도체·AI등17개성장산업에1320조원투자…5개년계획확정",
+  "日,반도체·피지컬AI등전략사업에5년간1320조원투자"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
