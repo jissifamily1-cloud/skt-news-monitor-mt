@@ -1,13 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.chosun.com/economy/industry-company/2026/12/25/NMNFLZWFXVEPTOXEDC4T54RBIM/",
-  "https://www.chosun.com/economy/auto/2026/12/25/RRZCFKIM7JGZHC4SCRTWNE4BXA/",
-  "https://www.news2day.co.kr/article/20261224500218",
-  "https://www.chosun.com/economy/science/2026/12/25/ZNB3BZUNJVAHLBHFO7RCTF6HHA/",
-  "https://www.theguru.co.kr/news/article.html?no=111397",
-  "https://www.theguru.co.kr/news/article.html?no=111516",
-  "https://www.theguru.co.kr/news/article.html?no=111401",
   "https://www.joongang.co.kr/article/25490696",
   "https://www.vegannews.co.kr/news/article.html?no=429512",
   "https://weeklytrade.co.kr/news/view.html?no=102911",
@@ -3000,15 +2993,18 @@
   "https://news.cpbc.co.kr/article/1177987?division=NAVER",
   "https://www.munhwa.com/article/11641294",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909942&plink=ORI&cooper=NAVER",
-  "https://mhnse.com/news/articleView.html?idxno=1752079"
+  "https://mhnse.com/news/articleView.html?idxno=1752079",
+  "https://www.yna.co.kr/view/AKR20261225057051109?input=1195m",
+  "https://www.mk.co.kr/article/12243072",
+  "https://www.imaeil.com/page/view/2026122521483506038",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590158.html",
+  "http://enews.imbc.com/News/RetrieveNewsInfo/529374",
+  "https://www.mk.co.kr/article/12243073",
+  "https://www.hankyung.com/article/2026122526127"
  ],
- "last_run": "2026-12-25T21:50:56.891774+09:00",
+ "last_run": "2026-12-25T21:55:52.032592+09:00",
  "initialized": true,
  "recent_sigs": [
-  [
-   "2026-12-25T15:55:25.056170+09:00",
-   "장비 DUV 생산 멀어진 수출통제에 반토막 목표 자립"
-  ],
   [
    "2026-12-25T16:05:22.913916+09:00",
    "결혼도 에이전트끼리 하는 AI가 문제냐 인간이 해킹도 시대"
@@ -3152,16 +3148,17 @@
   [
    "2026-12-25T21:45:28.932025+09:00",
    "경고 반도체법에 종합2보 단호히 거듭 반격"
+  ],
+  [
+   "2026-12-25T21:55:26.090891+09:00",
+   "개발하랬더니 사랑 합동결혼식까지 나누더니 키스하고"
+  ],
+  [
+   "2026-12-25T21:55:26.090891+09:00",
+   "키스만 에이전트 일탈 44번 내팽개친 나눴다 업무"
   ]
  ],
  "seen_titles": [
-  "브랜드는한국차,뼈대·배터리는중국산…부품도‘메이드인차이나...",
-  "유럽,中전기차하청기지로전락…日은70년숙적끼리동맹",
-  "[신(新)인물탐구(83)]한진그룹조원태회장⑥기업문화-조직은하나로...",
-  "첫‘리더급국가과학기술자’17명선정",
-  "美배터리스타트업SESAI,'20대1'액면병합추진...美증시상장유지...",
-  "美태커패스리튬프로젝트,2027년말준공…2028년연산4만톤체제목...",
-  "스탠다드리튬,LG엔솔·트라피구라와연2만톤리튬공급계약...건설...",
   "[오늘의운세]12월25일",
   "잉글랜드·웨일스주택에너지성능평가,4개지표로개편추진",
   "[오피니언]수출1조달러시대,왜KOTRA를이전해야하는가?",
@@ -6154,7 +6151,14 @@
   "교황,성탄기쁨속에\"인간다움을되찾읍시다!\"",
   "관세청세관신고웹해킹에86만명개인정보유출추정…여권번호일부...",
   "설거지에드릴까지…불붙은로봇'손끝'경쟁",
-  "가발쓴규현·로이킴에'월드스타'까지등장…'고막남친'크리스마스..."
+  "가발쓴규현·로이킴에'월드스타'까지등장…'고막남친'크리스마스...",
+  "교황\"우크라·가자·수단아이들의어둠,아기예수가밝혀\"(종합)",
+  "HRCap,AI채용엔진美특허따냈다",
+  "영화'1987'엔딩이'2026'으로…학잠입은대학생들,유튜브조회수43만...",
+  "인명구조에환자케어까지…AI만나진화하는드론",
+  "성시경,하정우결혼식축가부담감토로…지창욱“동영상엄청찍었다...",
+  "“반도체개발하랬더니키스하고사랑나누더니”…합동결혼식까지올...",
+  "키스만44번나눴다…업무내팽개친AI에이전트일탈"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
