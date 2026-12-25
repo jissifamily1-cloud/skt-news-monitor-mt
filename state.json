@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.ddaily.co.kr/page/view/2026122317394244621",
-  "https://www.newsis.com/view/NISX20261223_0003921889",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=907914",
-  "https://news.jtbc.co.kr/article/NB12334546?influxDiv=NAVER",
-  "https://www.nocutnews.co.kr/news/6627088",
-  "https://www.thepublic.kr/news/articleView.html?idxno=332989",
-  "https://news.dealsitetv.com/articles/180452",
-  "https://www.sentv.co.kr/article/view/sentv202612230148",
-  "http://www.newslock.co.kr/news/articleView.html?idxno=143242",
   "http://www.iminju.net/news/articleView.html?idxno=174600",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231603053520667",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231617390300672",
@@ -3000,9 +2991,18 @@
   "https://www.jemin.com/news/articleView.html?idxno=855113",
   "http://www.worktoday.co.kr/news/articleView.html?idxno=94441",
   "https://www.koreaittimes.com/news/articleView.html?idxno=160540",
-  "https://www.segye.com/newsView/20261225503361?OutUrl=naver"
+  "https://www.segye.com/newsView/20261225503361?OutUrl=naver",
+  "http://www.osen.co.kr/article/G1112927630",
+  "https://www.thedailypost.kr/news/articleView.html?idxno=118259",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898408",
+  "https://www.newspost.kr/news/articleView.html?idxno=228825",
+  "http://www.fins.co.kr/news/articleView.html?idxno=111120",
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000098099",
+  "https://www.bzeronews.com/news/articleView.html?idxno=827245",
+  "https://www.tokenpost.kr/news/blockchain/460214",
+  "https://www.inews365.com/news/article.html?no=949400"
  ],
- "last_run": "2026-12-25T12:41:07.222696+09:00",
+ "last_run": "2026-12-25T12:46:07.511238+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3143,15 +3143,6 @@
   ]
  ],
  "seen_titles": [
-  "방미통위,유료방송요금약관'자기완결신고제'로…직사채널도허용검...",
-  "방미통위,IPTV·케이블TV시장점유율'3분의1'상한폐지추진",
-  "유료방송점유율'3분의1'규제폐지…시청데이터산업자산으로활용",
-  "탄핵규탄대학생집회주최측\"오후7시4100명집결\"",
-  "'모두의AI'경쟁사들에밀리나…SKT·KT·카카오개선'승부수'",
-  "SKT·싱텔,6G공동백서발간…2029년까지네트워크협력연장",
-  "[재계투데이]삼성전자R&D캠퍼스,스마트빌딩최고등급外",
-  "통신사등에업은‘피클’…네카오와AI에이전트시장격돌",
-  "SKT,싱텔과6G백서발간…기술협력3년연장",
   "대리통화문턱넘나…KT·LG유플러스,피클과손잡은배경",
   "[텔코NOW]SKTㆍSKBㆍKTㆍLGU+ㆍLG헬로비전",
   "SKT사이버침해사고1년반…고객신뢰,하락폭64%회복",
@@ -6142,7 +6133,16 @@
   "구글주가292.91달러회복…제미나이신제품공세속AI투자확대",
   "뉴욕주,AI데이터센터규제강화…전력·환경비용기업부담확대",
   "[주간브리핑12.25]SK이노베이션,SKIET흡수합병승인…분리막투자...",
-  "‘공공기관174곳중달랑1곳이전’버스떠났는데…위성곤,정부‘T..."
+  "‘공공기관174곳중달랑1곳이전’버스떠났는데…위성곤,정부‘T...",
+  "첫FA때는미아신세였는데…36세외야수,2번째FA도쉽지않네,팀후...",
+  "위버스마인드,생활플랫폼으로보폭확장…하나원큐에'뇌새김'콘텐츠...",
+  "대만,AI호황에국민1인당40만원지급…韓'국민배당'은어디까지",
+  "한전,K-혁신성장유공산업부장관표창수상",
+  "4대금융지주조직개편…보험계열사경영과제도달라진다",
+  "네덜란드서메타AI안경판매제동…사생활침해우려",
+  "철도사고줄었지만운행장애연140건…정부'안전관리대수술'",
+  "[로빈후드온체인]아티피셜이누보유지갑이하루새1만5406개늘어.....",
+  "충북충주·진천,분산에너지특화지역선정…에너지자립시대열려"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
