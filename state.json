@@ -1,13 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898209",
-  "https://www.veritas-a.com/news/articleView.html?idxno=636765",
-  "https://it.donga.com/110242/",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4127026",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004122",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088323",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=639028",
   "https://www.newsis.com/view/NISX20261224_0003923148",
   "https://www.edaily.co.kr/News/Read?newsId=03831046645681800&mediaCodeNo=257",
   "http://coinreaders.com/280974",
@@ -3000,9 +2993,16 @@
   "https://it.chosun.com/news/articleView.html?idxno=3000000003094",
   "https://www.the-today.com/news/articleView.html?idxno=95767",
   "https://www.g-enews.com/view.php?ud=2026122706222054912bd56fbc3c_1",
-  "https://www.g-enews.com/view.php?ud=2026122622291228860c8c1c064d_1"
+  "https://www.g-enews.com/view.php?ud=2026122622291228860c8c1c064d_1",
+  "https://sports.hankooki.com/news/articleView.html?idxno=6945778",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010393",
+  "https://www.sedaily.com/article/20130863",
+  "https://www.g-enews.com/view.php?ud=20261226193805467420ae620e86_1",
+  "https://www.yna.co.kr/view/AKR20261224138800017?input=1195m",
+  "https://www.ytn.co.kr/_ln/0105_202612270628026722",
+  "https://www.yna.co.kr/view/AKR20261224155700003?input=1195m"
  ],
- "last_run": "2026-12-27T06:31:06.069263+09:00",
+ "last_run": "2026-12-27T06:35:50.812137+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3044,16 +3044,13 @@
   [
    "2026-12-27T06:25:39.097323+09:00",
    "슈퍼사이클 트럼프 역전된 뿔났다 무역통계 5년 만에"
+  ],
+  [
+   "2026-12-27T06:35:23.110532+09:00",
+   "오르고 내리고 엇갈린 물가 하이브리드차 자동차"
   ]
  ],
  "seen_titles": [
-  "블룸테크놀로지,로커스체인2027년1분기메인넷출시",
-  "[2027정시특집]한양대ERICA836명(36.1%)'확대'..영어변별력'강화'",
-  "[위클리크립토]FIU,스테이블코인발행사에도자금세탁방지의무추진...",
-  "블룸테크놀로지,로커스체인메인넷2027년1분기출시",
-  "[미리보는CES]60주년맞아'피지컬·에이전틱AI'전면에",
-  "[신한금융지주인사추적]이재규·임현정부사장발탁…이인균·최혁재...",
-  "로커스체인,2027년1분기메인넷출시…양자내성암호기술적용",
   "비트코인,사상첫2년연속하락눈앞…'3년오르고1년하락'공식흔...",
   "비트코인,사상첫2년연속하락눈앞…'4년주기'공식깨지나",
   "비트코인(BTC),2년연속연간손실위기...양자공포에'휘청'",
@@ -6046,7 +6043,14 @@
   "[아듀2026]전국민이해킹대상…줄줄이뚫린금융권",
   "[시선집중]헝가리배터리일제조사80곳서위반300건육박…환경주무...",
   "〔배터리인사이드〕알루코,SK온헝가리계약85%축소…LG엔솔납품...",
-  "‘中물류대란’피해직항로뚫은마쓰다…日자동차의동남아생존..."
+  "‘中물류대란’피해직항로뚫은마쓰다…日자동차의동남아생존...",
+  "2026스포츠결산…WBC8강에웃은야구,월드컵참사에운축구[스한위...",
+  "미고물가악순환구조…기업은가격올리고소비자는계속구매",
+  "잔디밟기도전에경쟁률13대1…파크골프장예약난에AI까지도입",
+  "[조희대탄핵규탄]대학가목소리모음...“민주주의는그런것이아닙...",
+  "코딩AI노린악성스킬1만개포착…기업개발인프라위협",
+  "AI사용해공부했더니...뇌에나타난변화는?",
+  "하이브리드차8%오르고전기차1%내리고…엇갈린자동차물가"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
