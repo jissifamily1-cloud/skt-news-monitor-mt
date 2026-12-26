@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909797&plink=ORI&cooper=NAVER",
-  "https://www.munhwa.com/article/11641258",
-  "https://www.joongang.co.kr/article/25490825",
-  "https://www.boannews.com/news/articleView.html?idxno=148243",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898415",
-  "https://www.hankookilbo.com/news/article/A2026122515020001898?did=NA",
-  "https://www.newscj.com/news/articleView.html?idxno=3460659",
-  "https://www.seoul.co.kr/news/politics/diplomacy/2026/12/25/20261225500123?wlog_tag3=naver",
-  "https://www.munhwa.com/article/11641260",
   "https://www.chosun.com/economy/economy_general/2026/12/25/QD56OOOXMFCWJL7E75JBMK3R5Y/",
   "http://www.breaknews.com/1264134",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=331396",
@@ -3000,9 +2991,18 @@
   "https://www.kukinews.com/article/view/kuk202612260004?mtm_campaign=naver",
   "https://www.wikitree.co.kr/articles/1186531",
   "https://www.g-enews.com/view.php?ud=2026122612080382992bd56fbc3c_1",
-  "https://www.sidae.com/article/2026122611404341596"
+  "https://www.sidae.com/article/2026122611404341596",
+  "https://www.ajunews.com/view/20261226122310896",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=639340",
+  "https://www.newsis.com/view/NISX20261226_0003924313",
+  "https://www.etnews.com/20261226000021",
+  "https://www.jemin.com/news/articleView.html?idxno=855295",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518010",
+  "http://www.newstown.co.kr/news/articleView.html?idxno=726817",
+  "https://hbnpress.com/news/view/1065578791120243",
+  "https://www.etnews.com/20261226000020"
  ],
- "last_run": "2026-12-26T12:26:00.721687+09:00",
+ "last_run": "2026-12-26T12:31:15.439639+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3127,15 +3127,6 @@
   ]
  ],
  "seen_titles": [
-  "이대통령\"잘키우면열끌로드안부럽다\"…'모두의AI'독려",
-  "하정우결혼식선물이뭐길래…4500명이몰려갔다",
-  "美전기차시장2년만의반등전망솔솔…K배터리·자동차도기대",
-  "관세청여행자휴대품세관신고웹,AI해킹으로털렸나?약86만명개인...",
-  "관세청도털렸다…86만명개인정보노출추정",
-  "유럽은행사이버공격1년새두배…ECB\"비상용현금집에보관해야...",
-  "관세청도AI해킹당했다…여행자세관신고웹해킹",
-  "철벽치는北,문지키는‘열쇠부대’…李대통령이찾은최전방[권윤...",
-  "‘美명문경시대회도AI안경에뚫렸다?’…MIT경시대회재시험결정",
   "관세청여행자세관신고웹해킹…86만명여권번호등유출추정",
   "청주대,반도체국책사업257억원확보…첨단인재양성거점도약",
   "심평원,조직개편단행…AI심사전환·시범사업평가기능강화",
@@ -6126,7 +6117,16 @@
   "지식재산처,대한민국세계4번째특허등록300만호달성",
   "고소6년만에기소된조국5촌조카1심서'면소'판결",
   "［자동차인사이드］日車업계中투자478억엔순회수…닛산·기아수출...",
-  "조지연의원,3년연속'국정감사국리민복상'수상자선정"
+  "조지연의원,3년연속'국정감사국리민복상'수상자선정",
+  "李대통령\"주권AI반드시필요\"…국민AI학습비지급구상",
+  "[테크톡노트]AI가AI를진화시키는'RSI'…초지능시계빨라지나",
+  "北해커들,제미나이·챗GPT등美AI로암호화폐등훔쳐",
+  "“삼성전자,갤럭시스토어에AI앱요약기능도입추진”",
+  "후지쓰도키타사장,라피더스에힘싣는다…첨단반도체사업지원의...",
+  "4대금융지주조직개편키워드…'포용금융확대·AI보안강화'",
+  "안양시,노동자보호부터AI고용안정까지…국무총리표창",
+  "머니업클래스,셀링남과소자본·무재고판매실전특강",
+  "화웨이,내년1월와이드스마트폰출시…초도물량최대200만대"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
