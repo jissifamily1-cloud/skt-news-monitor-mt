@@ -1,16 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html?partner=naver",
-  "https://econotimes.com/Fireblocks-CEO-Sees-AI-Hacking-as-More-Immediate-Crypto-Threat-1789641",
-  "https://econotimes.com/Nvidia-and-SpaceXSI-Join-Frontier-Model-Forum-on-AI-Safety-1789582",
-  "https://www.mk.co.kr/article/12242994",
-  "http://www.breaknews.com/1264148",
-  "https://www.mk.co.kr/article/12242992",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250063&t=NN",
-  "https://www.polinews.co.kr/news/articleView.html?idxno=751697",
-  "https://www.mk.co.kr/article/12242990",
-  "https://www.polinews.co.kr/news/articleView.html?idxno=751702",
   "https://www.segye.com/newsView/20261225504620?OutUrl=naver",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=670711",
   "https://www.fnnews.com/news/202612251706302916",
@@ -3000,9 +2990,19 @@
   "http://www.kjdaily.com/article.php?aid=1798265761696373002",
   "https://news.tf.co.kr/read/economy/2405701.htm",
   "https://www.khan.co.kr/article/202612261521001",
-  "https://www.g-enews.com/view.php?ud=202612261514439152e250e8e188_1"
+  "https://www.g-enews.com/view.php?ud=202612261514439152e250e8e188_1",
+  "https://www.newsis.com/view/NISX20261226_0003924341",
+  "https://www.joongdo.co.kr/web/view.php?key=20261225010008795",
+  "https://www.joongdo.co.kr/web/view.php?key=20261224010008769",
+  "https://www.nytimes.com/2026/12/24/well/ai-chatbot-medical-advice-openai.html?partner=naver",
+  "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html?partner=naver",
+  "https://biz.heraldcorp.com/article/10979870",
+  "https://www.joongdo.co.kr/web/view.php?key=20261224010008715",
+  "https://theviewers.co.kr/View.aspx?No=4374906",
+  "https://www.nocutnews.co.kr/news/6627367",
+  "http://coinreaders.com/281327"
  ],
- "last_run": "2026-12-26T15:25:57.778186+09:00",
+ "last_run": "2026-12-26T15:31:01.248100+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3083,16 +3083,6 @@
   ]
  ],
  "seen_titles": [
-  "‘Artificial’Review:ToServeMan",
-  "FireblocksCEOSeesAIHackingasMoreImmediateCryptoThreat",
-  "NvidiaandSpaceXSIJoinFrontierModelForumonAISafety",
-  "정기예금1200조돌파속만기짧은상품비중늘어",
-  "조희대대법원장한사람의문제로끝날것인가..K민주주의의새로운가...",
-  "내란기소줄줄이무죄를'曺탄핵탓'으로돌리는특검[사설]",
-  "12대만들겠다더니고작5대…中반도체장비'굴욕'",
-  "SKT,싱텔과6G협력2029년까지연장···AI네트워크기술확보속도",
-  "中로봇·희토류수출통제는K제조업의아킬레스건[사설]",
-  "LG유플러스,디지털기부로사회공헌방식다변화···일상속참여확...",
   "AI가찾았다…58년전아폴로8호사진속‘中핵실험추정섬광’",
   "[기자수첩]AI기본법1년,기약없는계도기간",
   "AI해킹잇따른호주,연말연시온라인행정서비스일부중단",
@@ -6082,7 +6072,17 @@
   "“반도체산단조성·정주인프라구축병행해야”",
   "북한해커,챗GPT·제미나이로가상자산4억달러탈취",
   "AI대신내가답해준다면?…‘인간챗봇’해봤더니",
-  "美·中반도체수출규제강화파장…공급망재편속주목할핵심주3선"
+  "美·中반도체수출규제강화파장…공급망재편속주목할핵심주3선",
+  "진중권\"그로테스크\"…장동혁도보투쟁'각설이패'빗댄이미지올렸다...",
+  "인천시,글로벌e스포츠구단'젠지'품나…본사IFEZ이전·복합돔연...",
+  "김해중학생15명,시의회서AI윤리조례심의체험",
+  "A.I.ModelsGaveSoundHealthAdvice,UntilTheyFacedPushback",
+  "OpenAIRevealsWhatCausedItsA.I.AgentstoHoldaVirtualWedding",
+  "“역대급레임덕될수도”…기로에선트럼프의2027년",
+  "인천대공과대학교수10명,'세계최상위2%연구자'선정",
+  "[2026송년오비추어리②]'가치투자'워런버핏·\"비이성적과열\"그...",
+  "성탄절선물사러간사이삼남매참변…슬픔잠긴장흥마을",
+  "[시세]솔라나(SOL)기업매수끊겼다…59.85달러시험대"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
