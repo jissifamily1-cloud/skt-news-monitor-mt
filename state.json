@@ -1,16 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590148.html",
-  "https://www.yna.co.kr/view/AKR20261225049352089?input=1195m",
-  "https://news.cpbc.co.kr/article/1177987?division=NAVER",
-  "https://www.munhwa.com/article/11641294",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909942&plink=ORI&cooper=NAVER",
-  "https://mhnse.com/news/articleView.html?idxno=1752079",
-  "https://www.yna.co.kr/view/AKR20261225057051109?input=1195m",
-  "https://www.mk.co.kr/article/12243072",
-  "https://www.imaeil.com/page/view/2026122521483506038",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590158.html",
   "http://enews.imbc.com/News/RetrieveNewsInfo/529374",
   "https://www.mk.co.kr/article/12243073",
   "https://www.hankyung.com/article/2026122526127",
@@ -3000,9 +2990,19 @@
   "http://game.dailyesports.com/view.php?ud=20261226202143100621ad998911_26",
   "http://www.breaknews.com/1264233",
   "https://kjmbc.co.kr/NewsArticle/1552070",
-  "https://www.inven.co.kr/webzine/news/?news=324961"
+  "https://www.inven.co.kr/webzine/news/?news=324961",
+  "https://siminilbo.co.kr/news/newsview.php?ncode=1160256289270475",
+  "https://siminilbo.co.kr/news/newsview.php?ncode=1160267805559090",
+  "https://www.etnews.com/20261226000071",
+  "http://coinreaders.com/281355",
+  "https://www.tokenpost.kr/news/insights/460658",
+  "https://www.cstimes.com/news/articleView.html?idxno=733387",
+  "https://www.edaily.co.kr/News/Read?newsId=01472726645682456&mediaCodeNo=257",
+  "https://www.newsis.com/view/NISX20261226_0003924464",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=143155",
+  "https://www.yna.co.kr/view/AKR20261226049200504?input=1195m"
  ],
- "last_run": "2026-12-26T20:30:59.242736+09:00",
+ "last_run": "2026-12-26T20:35:53.405002+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3047,16 +3047,6 @@
   ]
  ],
  "seen_titles": [
-  "성탄절에도힘과시…트럼프,이란·쿠바에경고",
-  "中,美반도체법에\"단호히반격\"거듭경고(종합2보)",
-  "교황,성탄기쁨속에\"인간다움을되찾읍시다!\"",
-  "관세청세관신고웹해킹에86만명개인정보유출추정…여권번호일부...",
-  "설거지에드릴까지…불붙은로봇'손끝'경쟁",
-  "가발쓴규현·로이킴에'월드스타'까지등장…'고막남친'크리스마스...",
-  "교황\"우크라·가자·수단아이들의어둠,아기예수가밝혀\"(종합)",
-  "HRCap,AI채용엔진美특허따냈다",
-  "영화'1987'엔딩이'2026'으로…학잠입은대학생들,유튜브조회수43만...",
-  "인명구조에환자케어까지…AI만나진화하는드론",
   "성시경,하정우결혼식축가부담감토로…지창욱“동영상엄청찍었다...",
   "“반도체개발하랬더니키스하고사랑나누더니”…합동결혼식까지올...",
   "키스만44번나눴다…업무내팽개친AI에이전트일탈",
@@ -6046,7 +6036,17 @@
   "숲최영우대표,2027년플랫폼개편예고\"지원규모120억원으로확대...",
   "트럼프통상압박·재긴축속미증시·코스피변동성확대",
   "26일'K-교육의모델만든다'",
-  "SOOP,2027년UX/UI개편과멀티뷰·업적시스템준비"
+  "SOOP,2027년UX/UI개편과멀티뷰·업적시스템준비",
+  "화성특례시,주민참여예산평가특별상…특별교부세2억원확보",
+  "화성특례시,AI활용행정업무개선…우수작16건선정",
+  "인천시,'젠지'본사·선수단유치추진…글로벌e스포츠거점조성",
+  "비트코인5만달러다시붕괴…크리스마스랠리는끝났나",
+  "[사설]AI를만든기업들은왜AI가위험하다고외치는가",
+  "인천시,글로벌명문'젠지이스포츠'유치협약…문화·콘텐츠(C)거점...",
+  "'월급받으며정년없는전문직도전'…수성대안경광학과65%가직장인",
+  "\"英,2044년독일제치고유럽최대경제국등극전망\"",
+  "한컴,AI직원12명이부른크리스마스캐럴…혼자서도팀을꾸리는시...",
+  "북한의사들러대학병원서연수…북러의료분야협력가속"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
