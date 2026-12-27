@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.sentv.co.kr/article/view/sentv202612260003",
-  "https://www.mk.co.kr/article/12243448",
-  "https://view.asiae.co.kr/article/2026122709175511215",
-  "https://www.joongang.co.kr/article/25491013",
-  "https://www.news1.kr/industry/general-industry/6399253",
-  "https://www.xportsnews.com/article/2232720",
-  "https://www.etnews.com/20261227000010",
-  "https://www.jbnews.com/news/articleView.html?idxno=1518932",
-  "https://www.edaily.co.kr/News/Read?newsId=01246406645682784&mediaCodeNo=257",
   "https://www.segye.com/newsView/20261223520882?OutUrl=naver",
   "https://econotimes.com/SoftBank-Pauses-SB-Energy-Listing-as-Ohio-Project-Seeks-Funding-1789723",
   "https://www.g-enews.com/view.php?ud=202612260823429773e250e8e188_1",
@@ -3000,9 +2991,18 @@
   "https://www.newsworker.co.kr/news/articleView.html?idxno=521885",
   "https://www.khan.co.kr/article/202612272030025",
   "https://www.newsis.com/view/NISX20261227_0003924642",
-  "https://www.hankyung.com/article/2026122742891"
+  "https://www.hankyung.com/article/2026122742891",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3793807",
+  "https://view.asiae.co.kr/article/2026122720400649080",
+  "http://www.newstown.co.kr/news/articleView.html?idxno=726832",
+  "https://econotimes.com/Former-Anthropic-Researchers-Move-AI-Safety-Work-Outside-Labs-1789832",
+  "https://biz.heraldcorp.com/article/10980191",
+  "https://www.tjb.co.kr/news05/bodo/view/id/107699",
+  "https://www.kyeongin.com/article/1777705",
+  "https://www.hankookilbo.com/news/article/A2026122719210003701?did=NA",
+  "https://www.newsis.com/view/NISX20261227_0003924981"
  ],
- "last_run": "2026-12-27T20:40:57.953441+09:00",
+ "last_run": "2026-12-27T20:46:03.075804+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3220,18 +3220,13 @@
   [
    "2026-12-27T20:40:30.877661+09:00",
    "출렁인다 증시 거품 반도체도 소비 줄고 내년 휘청 꺼지면"
+  ],
+  [
+   "2026-12-27T20:45:36.999437+09:00",
+   "삼성 착수 조사 해킹에 개인정보위 협력사 1600여건 털렸다"
   ]
  ],
  "seen_titles": [
-  "방송광고총량17%→20%확대…떠난광고주돌아오나",
-  "당내서“물러나라”요구에도버텼던장동혁…국힘앞날은[2026여의섬...",
-  "SK하이닉스,7세대‘HBM4E’조기양산돌입",
-  "“엔비디아HBM점유율,내년50%밑돌아…AMD·ASIC비중높아져”",
-  "삼성디스플레이,CES2027서1100Hz고주사율QD-OLED공개",
-  "꿈의'FA1000억'시대,해넘기기전열릴까...'단2억'계약만나와도...",
-  "CU,'포켓CUMCP'오픈…챗GPT부터카카오툴즈까지연동",
-  "청주공고공동실습소찾은학생,절반이상이중학생",
-  "美성인하루32시간활동…멀티태스킹에지친뇌",
   "러‘사보타주’에임계점다다른유럽…짙어지는전쟁그림자[세계는...",
   "SoftBankPausesSBEnergyListingasOhioProjectSeeksFunding",
   "구글알파벳vs아마존,2027년투자유망AI기업은어디일까",
@@ -6222,7 +6217,16 @@
   "김한종군수,860만㎡반도체클러스터조성지원건의",
   "공공기관떠나는땅집짓겠다지만···성남코이카·서초통일연구원...",
   "\"내년美소비줄고증시출렁인다…AI거품꺼지면韓반도체도'휘청...",
-  "삼성전자반도체부문임직원개인정보유출"
+  "삼성전자반도체부문임직원개인정보유출",
+  "군산나포면,분산에너지특화지역지정…마이크로그리드구축",
+  "KB금융,올들어생산적금융에25조원공급…연간목표153%달성",
+  "창원반송시장·대현프리몰,문화관광형시장육성사업동시선정",
+  "FormerAnthropicResearchersMoveAISafetyWorkOutsideLabs",
+  "하다하다코인까지SK하이닉스주가괴롭혀…무기한선물,현물의80%육...",
+  "천안공장신축현장에서인부2명추락사",
+  "[노트북]수도권에속한게죄는아니잖아",
+  "삼성전자도털렸다…협력사해킹에임직원정보유출",
+  "삼성,반도체협력사해킹에1600여건털렸다…개인정보위조사착수"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
