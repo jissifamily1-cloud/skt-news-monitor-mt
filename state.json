@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.news1.kr/bio/welfare-medical/6400498",
-  "https://www.news1.kr/photos/8284207",
-  "https://www.news1.kr/photos/8284202",
-  "https://www.etnews.com/20261228000369",
-  "https://www.yna.co.kr/view/PYH20261228138000013?input=1196m",
-  "https://www.goodmorningcc.com/news/articleView.html?idxno=458440",
-  "https://www.ddaily.co.kr/page/view/2026122809144442193",
-  "https://news.bizwatch.co.kr/article/mobile/2026/12/28/0022",
-  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92489",
   "https://www.munhwa.com/article/11641730",
   "https://www.catchnews.kr/news/articleView.html?idxno=132113",
   "https://www.mtnews.net/news/articleView.html?idxno=26954",
@@ -3000,15 +2991,20 @@
   "http://www.ujeil.com/news/articleView.html?idxno=397678",
   "http://www.ujeil.com/news/articleView.html?idxno=397658",
   "https://www.jemin.com/news/articleView.html?idxno=855840",
-  "https://www.segye.com/newsView/20261228516607?OutUrl=naver"
+  "https://www.segye.com/newsView/20261228516607?OutUrl=naver",
+  "https://www.segye.com/newsView/20261228513754?OutUrl=naver",
+  "http://www.4th.kr/news/articleView.html?idxno=2125069",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3794834",
+  "https://www.kyeongin.com/article/1777798",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749991",
+  "https://www.kukinews.com/article/view/kuk202612280187?mtm_campaign=naver",
+  "http://www.hellodd.com/news/articleView.html?idxno=114363",
+  "https://www.news1.kr/photos/8284459",
+  "https://www.newsis.com/view/NISI20261228_0002333722"
  ],
- "last_run": "2026-12-28T20:15:56.601455+09:00",
+ "last_run": "2026-12-28T20:21:02.186274+09:00",
  "initialized": true,
  "recent_sigs": [
-  [
-   "2026-12-28T14:15:32.913002+09:00",
-   "친구 게임 뺏는 등장"
-  ],
   [
    "2026-12-28T14:25:24.603970+09:00",
    "이규민 규제 경영 부사장 변수 원익IPS 오너 2세 대중국"
@@ -3551,15 +3547,6 @@
   ]
  ],
  "seen_titles": [
-  "건강정보검색도AI시대…국민3명중1명,생성형AI활용",
-  "美반도체정책불확실성에얼어붙은증시",
-  "반도체불확실성에고개숙인코스피",
-  "전력·용수와인재확보해법은…경기도의회,'반도체특위'지원책모색",
-  "국기에경례하는배경훈부총리",
-  "[2026년여론조사결산]대통령·여당지지율'널뛰기'",
-  "[주간클라우드동향/12월④]소버린AI외치는데…공공LLM서비스4건...",
-  "KT,기업용5G에'앱슬라이싱'도입…폰한대로업무·개인망분리",
-  "[통신브리핑]KT·LG유플러스·SK브로드밴드",
   "올해부산‘핫플’세대별선호지역뚜렷…“젊은층은해운대,고령층...",
   "LG유플러스\"부산역품은초량3동,방문객272만명늘어가장떴다\"",
   "대구시,'PhysicalAI로봇산업협의체'출범…국가R&D공동기획본격...",
@@ -6550,7 +6537,16 @@
   "\"울산과함께성장할공공기관필요\"",
   "UNIST부설과학영재학교울산유치무산",
   "美법무부,'연3,000%수익'미끼가상자산사기기소…영국인3명포함",
-  "李대통령“취임후불의의사망자줄어…한총리이하공직자들애써준..."
+  "李대통령“취임후불의의사망자줄어…한총리이하공직자들애써준...",
+  "야구,관중1200만·몸값300억대세…K리그는‘찬바람’[2026한국스...",
+  "AI학습용도서거래본격화…작가·출판사몫은",
+  "우리금융캐피탈,AI혁신플랫폼대고객서비스오픈…차량추천·금융...",
+  "반도체도시냐,아니냐…경기도지역화폐혜택도‘빈익빈부익부’",
+  "‘노동자추락사’반도체공장신축현장작업중지",
+  "[대구,전환의길을묻다]①국비10조·휴머노이드특화…대구경제체...",
+  "[인사]과학기술정보통신부",
+  "기념사하는배경훈부총리",
+  "원자력안전및진흥의날기념식"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
