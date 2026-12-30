@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99844",
-  "https://sports.donga.com/economy/article/all/20261230/135287900/1",
-  "https://econotimes.com/OpenAI-Demonstrates-Sound-Design-for-Three-Virtual-Worlds-in-Codex-1790652",
-  "https://www.dizzotv.com/site/data/html_dir/2026/12/30/2026123080117.html",
-  "https://www.hellot.net/news/article.html?no=117489",
-  "https://www.hellot.net/news/article.html?no=117491",
-  "https://www.econovill.com/news/articleView.html?idxno=762891",
-  "https://newscham.net/130368/",
-  "https://www.banronbodo.com/news/articleView.html?idxno=33617",
   "http://www.cctimes.kr/news/articleView.html?idxno=944897",
   "https://www.etnews.com/20261230000401",
   "https://imnews.imbc.com/news/2026/econo/article/10004242_36932.html",
@@ -3000,9 +2991,18 @@
   "https://www.m-economynews.com/news/article.html?no=74971",
   "https://www.topstarnews.net/news/articleView.html?idxno=16314230",
   "https://daily.hankooki.com/news/articleView.html?idxno=1440371",
-  "https://www.yna.co.kr/view/GYH20261230001000044?input=1363m"
+  "https://www.yna.co.kr/view/GYH20261230001000044?input=1363m",
+  "https://www.bzeronews.com/news/articleView.html?idxno=827492",
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=331890",
+  "https://www.ksmnews.co.kr/news/view.php?idx=635567",
+  "http://www.beyondpost.co.kr/view.php?ud=2026123020313073764c878f8fa1_30",
+  "https://www.donga.com/news/It/article/all/20261230/135293492/1",
+  "https://view.asiae.co.kr/article/2026123020541009348",
+  "http://www.srtimes.kr/news/articleView.html?idxno=221732",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3797134",
+  "https://zdnet.co.kr/view/?no=20261230203239"
  ],
- "last_run": "2026-12-30T20:51:03.738564+09:00",
+ "last_run": "2026-12-30T20:56:08.756137+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3511,15 +3511,6 @@
   ]
  ],
  "seen_titles": [
-  "한문·옛한글·외국어뒤섞인근대사료,AI로읽는다…나라지식정보·...",
-  "안벽3850m·9선석‘초대형메가포트’주인찾는다…BPA,진해신항운...",
-  "인천시교육청,논·서술형평가확대...공정성과현장안착이관건",
-  "'아듀2026'코스피5177.80으로올해증시마감…전년대비23%상승",
-  "서울사이버대,AI기반‘커리어온’기반진로·취업·이직지원",
-  "세무사회,내년AI대응상설조직구성…세무사직역확대추진",
-  "덕성여대박경희기획예산과장,교육부장관상최우수상수상…전국대학...",
-  "NH농협은행,2026사랑받은상품·서비스10대명작선정",
-  "[마켓리뷰]올해은행주에천만원투자했다면주가수익률1등은?",
   "[12월30일병원·의료소식]중앙보훈병원·서울대병원·중앙대병원·서...",
   "KB금융,오픈AI와AI전환·보안강화협력논의",
   "OpenAIDemonstratesSoundDesignforThreeVirtualWorldsinCodex",
@@ -6510,7 +6501,16 @@
   "코스피,올해22.9%상승한5177.80마감...우주·로봇·AIETF‘산타랠...",
   "티빙과태료1125만원…연계정보1323만건유출,추가제재는?",
   "방미통위'YTN최대주주'자격직권취소…유진,법적대응예고",
-  "[그래픽]방미통위,유진이엔티'YTN최대주주'직권취소"
+  "[그래픽]방미통위,유진이엔티'YTN최대주주'직권취소",
+  "[신년사]추경호대구시장\"경제대개조로미래100년준비\"…민생·AI혁...",
+  "한전KDN,동포·외국인주민대상디지털교육시설2곳구축",
+  "[경상매일신문선정2026년경북10대뉴스]굵직한국책사업잇단진전...",
+  "박찬대인천시장,민선9기공약204개확정…56조원규모‘인천대전환...",
+  "정부,4.6조출자해‘최상위AI’기업세운다…독파모·모두의AI와3각...",
+  "'尹정부YTN민영화'2년10개월만뒤집혀…경영권안갯속(종합)",
+  "티빙,연계정보보호의무방치…과태료1125만원",
+  "방미통위,YTN최대주주변경승인직권취소…유진이엔티소송·집행정...",
+  "SK하이닉스,ASML서'9.3조'DUV노광장비도입"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
