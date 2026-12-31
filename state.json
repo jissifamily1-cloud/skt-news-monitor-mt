@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.chosun.com/economy/tech_it/2026/12/31/BR7F6QZXFFD6FDSMAENWJ3X6GE/",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004600",
-  "https://www.koit.co.kr/news/articleView.html?idxno=210744",
-  "https://www.mediapen.com/news/view/1148268",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089447",
-  "https://www.ziksir.com/news/articleView.html?idxno=159231",
-  "https://www.datanet.co.kr/news/articleView.html?idxno=301796",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=204929",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=248916",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4128077",
   "https://www.cstimes.com/news/articleView.html?idxno=734030",
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298154&CMPT_CD=P0010",
@@ -3000,9 +2991,18 @@
   "https://www.khan.co.kr/article/202612312055005",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089537",
   "https://www.tokenpost.kr/news/insights/463019",
-  "https://www.wolyo.co.kr/news/articleView.html?idxno=323057"
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=323057",
+  "https://www.mk.co.kr/article/12242233",
+  "https://www.segye.com/newsView/20261231510226?OutUrl=naver",
+  "https://www.segye.com/newsView/20261231510227?OutUrl=naver",
+  "https://www.usmbc.co.kr/NewsArticle/882135",
+  "http://www.4th.kr/news/articleView.html?idxno=2125351",
+  "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026123118130948301?feed=na",
+  "https://www.mk.co.kr/article/12242374",
+  "https://www.newspim.com/news/view/20261231001076",
+  "https://www.jemin.com/news/articleView.html?idxno=856577"
  ],
- "last_run": "2026-12-31T21:01:30.226618+09:00",
+ "last_run": "2026-12-31T21:05:58.696504+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3243,15 +3243,6 @@
   ]
  ],
  "seen_titles": [
-  "양주시,지상작전사령부·밀리테크협회와드론·AI교류협약",
-  "李대통령,철도지하화'대구차별'주장반박…\"추가신청시심의검토...",
-  "시험자료10년나눠온스승의날영어연구소,기업70여곳과함께하는...",
-  "비트코인연간하락사상첫2년연속전망…깨진상승공식,2027년반등...",
-  "한국부동산원,공직복무관리우수기관선정…국토부장관표창",
-  "김정남신한은행장취임\"신뢰위에지속가능한일류은행세울것\"",
-  "세계최고82%따라잡은K바이오…중국과격차는더벌어져",
-  "동명대,소상공인디지털특성화대학성과공유회최우수상수상",
-  "2026년DI에서놓치면안되는AX기사는?",
   "[글로벌마켓리포트12월31일]",
   "삼성전자·하이닉스,중국공장장비반입연간허가아직미갱신",
   "트럼프,中자동차에16년빗장…2042년까지美시장진입금지",
@@ -6242,7 +6233,16 @@
   "지난해소비자물가2.7%상승…3년만에최고",
   "안양시의회2027년시민신뢰·현장중심의정강화",
   "[토큰분석]비트코인5만1000달러회복…양자위협,해법은찾았지만시...",
-  "일몰법안5건국회통과에…정부,밤9시임시국무회의소집"
+  "일몰법안5건국회통과에…정부,밤9시임시국무회의소집",
+  "인기폭발AI비서…넘어야할산많네[CEO라운지]",
+  "청춘의패기,관록의투혼…꿈,羊껏펼쳐라",
+  "양현종200승·안세영12승…‘도장깨기’도전은계속된다",
+  "북구,일자리창출종합계획추진",
+  "hy·KFC잇단해킹…급여·근로계약정보까지유출",
+  "도교육청,'AI민원전화'끊을권리허용",
+  "ESS발전소가된양파밭…캐시카우로",
+  "[AI상보]'레오·장추안31점합작'현대캐피탈,우리카드3-0셧아웃승…...",
+  "스트래티지주가7.91%급등…비트코인5만1,000달러돌파에매수세유..."
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
