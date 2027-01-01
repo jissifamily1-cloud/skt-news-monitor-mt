@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.hani.co.kr/arti/international/international_general/1294612.html",
-  "https://biz.sbs.co.kr/article_hub/20000356222?division=NAVER",
-  "https://www.fnnews.com/news/202612311331012806",
-  "https://sports.donga.com/region/article/all/20270101/135301521/1",
-  "http://www.sisacast.kr/news/articleView.html?idxno=103913",
-  "https://sports.donga.com/region/article/all/20270101/135301531/1",
-  "https://www.greened.kr/news/articleView.html?idxno=359259",
-  "http://www.yonhapnewstv.co.kr/news/AKR20270101091605784",
-  "http://www.sisacast.kr/news/articleView.html?idxno=103894",
   "https://sports.donga.com/region/article/all/20270101/135301441/1",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5239352",
   "https://www.hankookilbo.com/news/article/A2027010109090000593?did=NA",
@@ -3000,9 +2991,18 @@
   "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190191.html",
   "https://www.thebk.co.kr/news/articleView.html?idxno=313668",
   "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190195.html",
-  "https://www.sedaily.com/article/20133456"
+  "https://www.sedaily.com/article/20133456",
+  "https://zdnet.co.kr/view/?no=20270101215023",
+  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436490",
+  "https://www.joongang.co.kr/article/25492707",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754144",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726863",
+  "https://zdnet.co.kr/view/?no=20261231193136",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726856",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754136",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726855"
  ],
- "last_run": "2027-01-01T21:50:57.217403+09:00",
+ "last_run": "2027-01-01T21:55:53.308812+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3100,18 +3100,13 @@
   [
    "2027-01-01T21:50:27.394165+09:00",
    "배후 기흥 거래절벽에 주거지 동탄 규제지역 처인구 풍선효과"
+  ],
+  [
+   "2027-01-01T21:55:19.793655+09:00",
+   "수출 지난해 1조달러 돌파"
   ]
  ],
  "seen_titles": [
-  "AI해킹에뚫린유럽…공공망·은행등공격에줄줄이마비",
-  "롯데百\"연말카운트다운에5만명모여\"…롯데월드타워서도불꽃쇼",
-  "투자자레이달리오...스스로생각하는AI로인류위협",
-  "이상일용인특례시장,신년사..“용인,새해에도새역사만든다”",
-  "[인사]한국생산성본부",
-  "성수석이천시장,“새로운이천열겠다”",
-  "SK하이닉스용인첫클린룸2월개방한다는데…삼호개발공사는3월까지",
-  "지난한해수출1조1,931억달러…역대최고기록",
-  "BS한양,전남고흥'96MW급BESS상업운전'돌입…남부발전과컨소시엄",
   "최현덕남양주시장,2027년‘AI산업도시·교통·경제·복지’도약선...",
   "이대통령,현충원참배로2027년공식일정시작",
   "李,현충원참배로새해시작...방명록에\"함께성장하는대한민국\"",
@@ -6102,7 +6097,16 @@
   "내년총선서'與지지'39%'野지지'50%…'K보너스'반대66%",
   "추경호대구시장,해맞이현장서\"민생경제최우선\"…신공항·군부대이...",
   "\"사람같네\"축구몸싸움에실수만회까지…테슬라,3세대휴머노이드...",
-  "규제지역동탄·기흥거래절벽에처인구풍선효과…반도체배후주거지..."
+  "규제지역동탄·기흥거래절벽에처인구풍선효과…반도체배후주거지...",
+  "[2027보안리더]이원태\"보안부채민낯...대한민국사이버보안리셋해...",
+  "[신년사]박정원두산그룹회장\"적기투자와차질없는실행으로AI시대...",
+  "‘탄핵논리’AI검색한김민석에…주진우“논리없는與현주소”",
+  "다섯가지숫자로전망한‘2027년의세계’",
+  "[TechInsight]AI코딩시대,마이크로서비스는계속필요할까?",
+  "\"AI방어오작동\"...국내외11개기업이내다본2027년보안",
+  "KEA회장에노태문삼성전자사장취임\"글로벌AI산업주역도약힘쓸...",
+  "미,캐나다산자동차에35%관세발표…중국“적절한시기에보복조치...",
+  "지난해수출1조달러첫돌파...반도체208%↑"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
