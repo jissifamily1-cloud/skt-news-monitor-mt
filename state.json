@@ -1,16 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000356223?division=NAVER",
-  "http://www.worktoday.co.kr/news/articleView.html?idxno=94710",
-  "https://www.fnnews.com/news/202701010908465827",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900456",
-  "http://www.sisacast.kr/news/articleView.html?idxno=103911",
-  "https://www.edaily.co.kr/News/Read?newsId=01977846648593456&mediaCodeNo=257",
-  "https://zdnet.co.kr/view/?no=20261231193136",
-  "https://news.cpbc.co.kr/article/1178133?division=NAVER",
-  "https://www.yna.co.kr/view/AKR20270101026100091?input=1195m",
-  "https://www.smartbizn.com/news/articleView.html?idxno=164088",
   "https://www.hani.co.kr/arti/international/international_general/1294612.html",
   "https://biz.sbs.co.kr/article_hub/20000356222?division=NAVER",
   "https://www.fnnews.com/news/202612311331012806",
@@ -3000,15 +2990,21 @@
   "https://enter.etoday.co.kr/news/view/307494",
   "https://www.imaeil.com/page/view/2027010120413815772",
   "https://www.ajunews.com/view/20270101213646383",
-  "https://www.sedaily.com/article/20133454"
+  "https://www.sedaily.com/article/20133454",
+  "https://biz.heraldcorp.com/article/10985827",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003919",
+  "http://www.newskr.kr/news/articleView.html?idxno=109448",
+  "http://www.4th.kr/news/articleView.html?idxno=2125367",
+  "https://www.sedaily.com/article/20133458",
+  "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190205.html",
+  "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190191.html",
+  "https://www.thebk.co.kr/news/articleView.html?idxno=313668",
+  "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190195.html",
+  "https://www.sedaily.com/article/20133456"
  ],
- "last_run": "2027-01-01T21:45:57.232859+09:00",
+ "last_run": "2027-01-01T21:50:57.217403+09:00",
  "initialized": true,
  "recent_sigs": [
-  [
-   "2027-01-01T15:50:26.796334+09:00",
-   "오래갈 규제 쿠바 공습보다 카드는 중국의"
-  ],
   [
    "2027-01-01T16:05:22.175892+09:00",
    "양의 함께 로봇이 붉은 사람과 그리는"
@@ -3100,19 +3096,13 @@
   [
    "2027-01-01T21:45:27.856538+09:00",
    "여전 인력 외국산 규제 임박 장비 의존"
+  ],
+  [
+   "2027-01-01T21:50:27.394165+09:00",
+   "배후 기흥 거래절벽에 주거지 동탄 규제지역 처인구 풍선효과"
   ]
  ],
  "seen_titles": [
-  "11년만의최대'강달러'…유로·엔약세속원화는반등",
-  "[신년사]박정원두산그룹회장\"AI시대선점할적기투자로미래성장...",
-  "반도체수출3배로…지난해수출1조1931억달러'신기록'",
-  "반도체가끌어올린수출1조달러…韓,세계4강진입눈앞",
-  "[신년사]박상형한전KDN사장\"AX중심미래사업본격화…글로벌에너...",
-  "윤영달PBA총재신년\"프로당구팀리그12개로늘리겠다\"",
-  "안랩·구글등국내외11대기업이본2027년보안전망",
-  "[신년사]이대통령\"민생역전의새역사쓰겠다\"",
-  "'인간비하'논란메타AI수장\"불법녹음\"주장에내로남불비판",
-  "[신년사]최태원\"AI시대,기업작동원리부터다시설계해야\"···SK그...",
   "AI해킹에뚫린유럽…공공망·은행등공격에줄줄이마비",
   "롯데百\"연말카운트다운에5만명모여\"…롯데월드타워서도불꽃쇼",
   "투자자레이달리오...스스로생각하는AI로인류위협",
@@ -6102,7 +6092,17 @@
   "‘너의그라운드’한효주,공명위해‘쇼케이스’개최",
   "테슬라,모델Y·모델3가격새해첫날'최대170만원'기습인상",
   "[아주경제오늘의뉴스종합]한풀꺾인기름값…휘발유·경유7개월째하...",
-  "中반도체,외국산장비·인력의존여전…美규제임박"
+  "中반도체,외국산장비·인력의존여전…美규제임박",
+  "외환위기30년,끝짜리‘7’은정점‘8’은시련…경제궤적,이번에도...",
+  "[테크2027]지상망넘보는스타링크…통신시장지각변동",
+  "[통신맥락읽기]'영업익5조'문턱…사람내보내고통신망은뒷전",
+  "중국,AI통제불능막는다…'AI강제폐기'까지법제화",
+  "“연봉도워라밸도아니었다”…직장인들이3년째꼽은최고의복지는...",
+  "세계부자1위는머스크…젠슨황은16위로추락,이재용95위",
+  "내년총선서'與지지'39%'野지지'50%…'K보너스'반대66%",
+  "추경호대구시장,해맞이현장서\"민생경제최우선\"…신공항·군부대이...",
+  "\"사람같네\"축구몸싸움에실수만회까지…테슬라,3세대휴머노이드...",
+  "규제지역동탄·기흥거래절벽에처인구풍선효과…반도체배후주거지..."
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
