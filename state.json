@@ -1,11 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.donga.com/news/Society/article/all/20270101/135303838/1",
-  "https://www.jemin.com/news/articleView.html?idxno=856799",
-  "https://www.kbsm.net/news/view.php?idx=548093",
-  "https://www.obsnews.co.kr/news/articleView.html?idxno=1549074",
-  "https://www.wikitree.co.kr/articles/1188323",
   "https://www.kbsm.net/news/view.php?idx=548338",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=900532",
   "https://www.newscj.com/news/articleView.html?idxno=3462947",
@@ -3000,9 +2995,14 @@
   "https://m.sports.naver.com/basketball/article/065/0000307242",
   "https://biz.heraldcorp.com/article/10986121",
   "https://mpmbc.co.kr/NewsArticle/1552964",
-  "https://www.wikitree.co.kr/articles/1188450"
+  "https://www.wikitree.co.kr/articles/1188450",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089591",
+  "https://www.womentimes.co.kr/news/articleView.html?idxno=109318",
+  "https://zdnet.co.kr/view/?no=20261231123136",
+  "http://www.breaknews.com/1266429",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701020033&t=NN"
  ],
- "last_run": "2027-01-02T17:51:02.161074+09:00",
+ "last_run": "2027-01-02T17:55:46.516639+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3059,11 +3059,6 @@
   ]
  ],
  "seen_titles": [
-  "‘세무냥이’단독범행아니었다…여자친구가족계정20여개빌려",
-  "유럽중앙은행,물가잡지못한채새해맞아…3월추가금리인상가능...",
-  "[신년특집]대구시,생활기반시설확충해안전하고편리한도시만든다",
-  "[월드e브리핑]달러11년만에최대연간상승…유로·엔밀리고원화...",
-  "머스크가직접끊었던앤트로픽과테슬라가장기사용계약…금액·기간...",
   "[기획특집]대구군위군,‘미래100년성장도시·행복도시완성’···...",
   "이학수\"시민삶이나아져야정읍발전…민선9기성과본격화\"",
   "[2027신년사]오태석우주청장\"대체불가우주항공강국도약\"…4대중...",
@@ -6058,7 +6053,12 @@
   "가스공사강혁감독\"이주영강심장답게해결했다\"",
   "삼전닉스입사직행‘서울대는반대합니다’…반도체학과신설에학생...",
   "통합특별시2년차...\"균형발전시험대\"",
-  "“설악산은언제나그자리에있습니다”…등산객에게긴급공지띄운..."
+  "“설악산은언제나그자리에있습니다”…등산객에게긴급공지띄운...",
+  "LG유플러스'Simply.U+'1주년…홍범식사장손편지초대로고객1170명...",
+  "[신년기획-2027년여성의삶을바꿀10대의제](상)성평등의전환점될...",
+  "통신넘어AI로…SKT의한해발자취",
+  "전남광주시의회통합도시교통위,출범6개월간290건의정성과…‘원데...",
+  "다시터진중동전쟁…새해증시더불안한이유"
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
