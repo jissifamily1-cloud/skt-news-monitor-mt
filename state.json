@@ -1,15 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.mk.co.kr/article/12247888",
-  "https://www.aitimes.kr/news/articleView.html?idxno=43525",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=70621",
-  "https://www.electimes.com/news/articleView.html?idxno=376900",
-  "https://www.livebiz.today/news/articleView.html?idxno=208300",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089651",
-  "https://www.businessplus.kr/news/articleView.html?idxno=122443",
-  "https://imnews.imbc.com/replay/2027/nwdesk/article/10004735_37004.html",
-  "http://www.breaknews.com/1266359",
   "https://www.daejonilbo.com/news/articleView.html?idxno=2324432",
   "https://www.sportschosun.com/basketball/2027-01-01/202701010100004870000208",
   "https://www.munhwa.com/article/11642711",
@@ -3000,9 +2991,18 @@
   "https://weekly.khan.co.kr/article/202701021632001",
   "https://www.yna.co.kr/view/AKR20270102059000007?input=1195m",
   "https://www.boannews.com/news/articleView.html?idxno=148392",
-  "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293537"
+  "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293537",
+  "https://www.news1.kr/sports/basketball/6405690",
+  "http://www.osen.co.kr/article/G1112931487",
+  "https://dgmbc.com/NewsArticle/882267",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900611",
+  "https://www.newspim.com/news/view/20270102000133",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519978",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299424&CMPT_CD=P0010",
+  "https://www.industrynews.co.kr/news/articleView.html?idxno=92660",
+  "https://www.newsis.com/view/NISX20270102_0003932703"
  ],
- "last_run": "2027-01-02T16:40:57.411346+09:00",
+ "last_run": "2027-01-02T16:45:57.588660+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3071,15 +3071,6 @@
   ]
  ],
  "seen_titles": [
-  "“586운동권의비참한말로”…주진우,AI에‘曺탄핵논리’물은김...",
-  "일론머스크,\"세계1위로가는명확한길열렸다\"…스페이스X,GPU22만장...",
-  "[신년사]박정원두산그룹회장\"투자전제달라지면기존결정에얽매...",
-  "허진규일진그룹회장\"위기넘는혁신으로도약할것\"",
-  "노태문삼성전자사장,전자정보통신산업진흥회신임회장취임",
-  "[김윤호칼럼]이재명신년사양극화대전환…2027신년사수출1조달...",
-  "[신년사]박정원두산회장\"AI시대성장기회…적기투자로성장기반...",
-  "새해벽두부터'관세'포문‥올해도'트럼프쇼크'에험난",
-  "장길선구례군수“군민행복이지방소멸해답…함께하는3만구례앞당...",
   "테슬라새해첫날가격최대170만원인상…세제혜택도축소",
   "'게이지프림,완전히돌아왔다'울산현대모비스,'자밀워니2점'서울...",
   "[신년사]김일동방사청장“핵잠·KF-21핵심전력빈틈없이관리…올해...",
@@ -6070,7 +6061,16 @@
   "30년전이미한번충전으로500㎞달리는전기차가있었다?…GM은왜E...",
   "'슈퍼루키'이주영결승득점…프로농구가스공사,4연승질주",
   "리투아니아전자정부포털해킹...전체인구수준의290만명·법인정보...",
-  "부산시교육청,미래정책국신설′AI역량강화′"
+  "부산시교육청,미래정책국신설′AI역량강화′",
+  "'슈퍼루키'이주영,종료2초전위닝샷…가스공사4연승질주",
+  "‘이동근상대로위닝샷작렬’포효한슈퍼루키이주영“5순위지만1...",
+  "'또!이주영'연승대결이겨낸한국가스공사…'4연승'폭발,가까워진...",
+  "'이주영결승포'한국가스공사,KT잡고4연승질주",
+  "'[AI상보]'이주영결승득점'가스공사,KT꺾고4연승…2위삼성반경...",
+  "사이버공격고도화에보안시장확대…파이오링크수혜'모락모락'",
+  "김애란도이슬아도질투한기자...그가질투하지않기로한것들",
+  "삼양홀딩스,지투엔434억원에인수…지분100%확보",
+  "유승민\"李정부,경제정책원점서재검토해야…돈만더퍼부어\""
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
