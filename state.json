@@ -1,14 +1,6 @@
 {
  "_diag_getupdates": "{\"ok\":true,\"result\":[{\"update_id\":645760323,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760324,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,\"can_delete_stories\":true,\"can_manage_direct_messages\":true,\"is_anonymous\":false,\"can_manage_voice_chats\":true}}},{\"update_id\":645760325,\n\"my_chat_member\":{\"chat\":{\"id\":-1004415737314,\"title\":\"\\uc5c5\\uacc4 \\ub274\\uc2a4 \\ubaa8\\ub2c8\\ud130\\ub9c1\",\"type\":\"channel\"},\"from\":{\"id\":6544095032,\"is_bot\":false,\"first_name\":\"\\ud638\\uc900\",\"last_name\":\"\\uc9c0\",\"language_code\":\"ko\"},\"date\":1781594581,\"old_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"left\"},\"new_chat_member\":{\"user\":{\"id\":8564471186,\"is_bot\":true,\"first_name\":\"\\uc778\\uc0ac\\ubd80\\uace0 \\uc54c\\ub9ac\\ubbf8\",\"username\":\"skt_personnel_bot\"},\"status\":\"administrator\",\"can_be_edited\":false,\"can_manage_chat\":true,\"can_change_info\":true,\"can_post_messages\":true,\"can_edit_messages\":true,\"can_delete_messages\":true,\"can_invite_users\":true,\"can_restrict_members\":true,\"can_promote_members\":true,\"can_manage_video_chats\":true,\"can_post_stories\":true,\"can_edit_stories\":true,",
  "seen_urls": [
-  "https://www.sedaily.com/article/20133458",
-  "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190205.html",
-  "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190191.html",
-  "https://www.thebk.co.kr/news/articleView.html?idxno=313668",
-  "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190195.html",
-  "https://www.sedaily.com/article/20133456",
-  "https://zdnet.co.kr/view/?no=20270101215023",
-  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436490",
   "https://www.joongang.co.kr/article/25492707",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754144",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726863",
@@ -3000,9 +2992,17 @@
   "http://www.journalist.or.kr/news/article.html?no=62426",
   "https://www.seoulfn.com/news/articleView.html?idxno=647473",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202701021813091800601",
-  "https://www.seoulfn.com/news/articleView.html?idxno=647419"
+  "https://www.seoulfn.com/news/articleView.html?idxno=647419",
+  "https://biz.heraldcorp.com/article/10985827",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003919",
+  "http://www.newskr.kr/news/articleView.html?idxno=109448",
+  "https://www.edaily.co.kr/News/Read?newsId=01515366648593784&mediaCodeNo=257",
+  "https://www.edaily.co.kr/News/Read?newsId=01518646648593784&mediaCodeNo=257",
+  "https://www.news2day.co.kr/article/20270102500013",
+  "https://news.tf.co.kr/read/economy/2408044.htm",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089763"
  ],
- "last_run": "2027-01-02T18:25:49.602261+09:00",
+ "last_run": "2027-01-02T18:31:04.164442+09:00",
  "initialized": true,
  "recent_sigs": [
   [
@@ -3051,14 +3051,6 @@
   ]
  ],
  "seen_titles": [
-  "“연봉도워라밸도아니었다”…직장인들이3년째꼽은최고의복지는...",
-  "세계부자1위는머스크…젠슨황은16위로추락,이재용95위",
-  "내년총선서'與지지'39%'野지지'50%…'K보너스'반대66%",
-  "추경호대구시장,해맞이현장서\"민생경제최우선\"…신공항·군부대이...",
-  "\"사람같네\"축구몸싸움에실수만회까지…테슬라,3세대휴머노이드...",
-  "규제지역동탄·기흥거래절벽에처인구풍선효과…반도체배후주거지...",
-  "[2027보안리더]이원태\"보안부채민낯...대한민국사이버보안리셋해...",
-  "[신년사]박정원두산그룹회장\"적기투자와차질없는실행으로AI시대...",
   "‘탄핵논리’AI검색한김민석에…주진우“논리없는與현주소”",
   "다섯가지숫자로전망한‘2027년의세계’",
   "[TechInsight]AI코딩시대,마이크로서비스는계속필요할까?",
@@ -6050,7 +6042,15 @@
   "유료방송'시들',유료OTT는'훨훨'",
   "[신년기획/붉은양의승부사들⑥]해상풍력에건48세범LG가들(끝)",
   "‘그룹컨트롤타워’서린빌딩입성하는SK하이닉스…AI메모리주도권...",
-  "[신년기획/로봇,첫출근②]\"1대당최대3억원\"···대량생산통한..."
+  "[신년기획/로봇,첫출근②]\"1대당최대3억원\"···대량생산통한...",
+  "외환위기30년,끝짜리‘7’은정점‘8’은시련…경제궤적,이번에도...",
+  "[테크2027]지상망넘보는스타링크…통신시장지각변동",
+  "[통신맥락읽기]'영업익5조'문턱…사람내보내고통신망은뒷전",
+  "추경호대구시장“미래100년위한경제대개조…시민이변화체감하도...",
+  "이철우경북도지사“AI·세계화로성장이끌고민생챙길것”",
+  "[2027신년사]곽노정SK하이닉스대표“AI시대,변화속도더높여야...",
+  "삼성사장단,새해첫주말부터한자리…이재용회장과신년만찬",
+  "2027대학정시원서접수오는4일개시…대학별마감시각·확정등급..."
  ],
  "press_names": {
   "kpenews.com": "한국정경신문",
